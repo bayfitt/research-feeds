@@ -1,0 +1,12 @@
+[Unit]
+Description=Software research feeds and local JSON API
+
+[Service]
+ExecStart=%h/.local/bin/research-feeds serve
+Restart=on-failure
+RestartSec=5s
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

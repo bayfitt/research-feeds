@@ -1,0 +1,136 @@
+[
+  {
+    "id": "rust",
+    "title": "Rust Blog",
+    "kind": "rss",
+    "topic": "Languages",
+    "evidence": "official",
+    "url": "https://blog.rust-lang.org/feed.xml",
+    "minutes": 120,
+    "max_items": 30
+  },
+  {
+    "id": "inside-rust",
+    "title": "Inside Rust",
+    "kind": "rss",
+    "topic": "Languages",
+    "evidence": "official",
+    "url": "https://blog.rust-lang.org/inside-rust/feed.xml",
+    "minutes": 120,
+    "max_items": 30
+  },
+  {
+    "id": "mojo-max",
+    "title": "Mojo and MAX",
+    "kind": "rss",
+    "topic": "Languages",
+    "evidence": "release",
+    "url": "https://github.com/modular/modular/releases.atom",
+    "minutes": 120,
+    "max_items": 30
+  },
+  {
+    "id": "rust-gpu",
+    "title": "Rust GPU",
+    "kind": "rss",
+    "topic": "GPU and inference",
+    "evidence": "release",
+    "url": "https://github.com/Rust-GPU/rust-gpu/releases.atom",
+    "minutes": 120,
+    "max_items": 30
+  },
+  {
+    "id": "verus",
+    "title": "Verus",
+    "kind": "rss",
+    "topic": "Verification",
+    "evidence": "release",
+    "url": "https://github.com/verus-lang/verus/releases.atom",
+    "minutes": 120,
+    "max_items": 30
+  },
+  {
+    "id": "pacmpl",
+    "title": "Proceedings of the ACM on Programming Languages",
+    "kind": "crossref",
+    "topic": "Research",
+    "evidence": "publication_record",
+    "url": "https://api.crossref.org/journals/2475-1421/works?filter=type%3Ajournal-article&sort=published&order=desc&rows=14",
+    "minutes": 1440
+  },
+  {
+    "id": "github-mojo",
+    "title": "Active Mojo repositories",
+    "kind": "github_search",
+    "topic": "Languages",
+    "evidence": "discovery",
+    "query": "language:Mojo archived:false fork:false stars:>=2 pushed:>={120}",
+    "minutes": 480
+  },
+  {
+    "id": "goose",
+    "title": "Wouter van Oortmerssen’s Goose releases",
+    "topic": "Experimental languages",
+    "url": "https://github.com/aardappel/goose/releases.atom",
+    "kind": "rss",
+    "evidence": "release",
+    "minutes": 120,
+    "max_items": 16,
+    "repository": "aardappel/goose"
+  },
+  {
+    "id": "bend",
+    "title": "Bend 2",
+    "topic": "Experimental languages",
+    "url": "https://github.com/bendlang/bend/releases.atom",
+    "kind": "rss",
+    "evidence": "release",
+    "minutes": 120,
+    "max_items": 16,
+    "repository": "bendlang/bend"
+  },
+  {
+    "id": "sakana",
+    "title": "Sakana AI research",
+    "topic": "Experimental AI",
+    "url": "https://sakana.ai/feed.xml",
+    "kind": "rss",
+    "evidence": "research_lab",
+    "minutes": 480,
+    "max_items": 15
+  },
+  {
+    "id": "arxiv-frontier-agents",
+    "title": "arXiv experimental AI and agents",
+    "topic": "Experimental AI",
+    "url": "https://rss.arxiv.org/rss/cs.AI",
+    "kind": "rss",
+    "evidence": "preprint",
+    "minutes": 360,
+    "max_items": 25,
+    "keywords": [
+      "self-improv",
+      "agentic science",
+      "research agent",
+      "simulation",
+      "recursive language",
+      "program synthes",
+      "language model harness",
+      "tool use",
+      "coding agent",
+      "neural compiler",
+      "multi-agent",
+      "multiagent",
+      "scientific discovery"
+    ]
+  },
+  {
+    "id": "github-experimental-languages",
+    "title": "Recent experimental language implementations",
+    "kind": "github_search",
+    "topic": "Experimental languages",
+    "evidence": "discovery",
+    "minutes": 480,
+    "query": "topic:programming-language archived:false fork:false stars:>=3 created:>={160} pushed:>={50}"
+  }
+]

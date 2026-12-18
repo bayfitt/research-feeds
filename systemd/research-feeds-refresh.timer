@@ -1,0 +1,10 @@
+[Unit]
+Description=Check software research subscriptions every hour
+
+[Timer]
+OnCalendar=hourly
+Persistent=yes
+RandomizedDelaySec=3m
+
+[Install]
+WantedBy=timers.target
