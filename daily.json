@@ -1,9 +1,149 @@
 {
   "schema": 1,
-  "edition_at": "2026-12-18T05:12:24+00:00",
-  "checked_at": "2026-12-18T04:42:05+00:00",
+  "edition_at": "2026-12-18T12:05:29+00:00",
+  "checked_at": "2026-12-18T12:02:01+00:00",
   "source_count": 27,
   "items": [
+    {
+      "id": "ae4a190d20b93f0fdf948ab49b2ded919aef7f638ca32f615879f063e4011c6c",
+      "title": "1.0.10",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.10",
+      "summary": "Security MCP/agent tools no longer leak LP_* secrets to the model: getEnv answers Set. or Not set. instead of the…",
+      "published": "2026-12-18T11:06:26+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "fb4f9e8d7fa6fde80eec8d3e0d024c9e585073178e59555d12df348405ec21ab",
+      "title": "Rolling Release 0.2026.12.18.da30390",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.18.da30390",
+      "summary": "Rolling release from Continuous Integration",
+      "published": "2026-12-18T10:02:59+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "f0c2d57c2af57aaad4d80e070d705ab1c882f2576828fe28307806e3f8bcd49d",
+      "title": "Inlining MLIR with Machine Learning Guided Optimization",
+      "url": "https://arxiv.org/abs/2612.27620",
+      "summary": "arXiv:2612.27620v1 Announce Type: new Abstract: Compiler optimization involves selecting transformations under competing objectives, including execution performance, code size, and compilation…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "e91ead273707358f8809b026b0f6d02ed75bc15d4a23859cf59aa844b35a977a",
+      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+      "url": "https://arxiv.org/abs/2612.27948",
+      "summary": "arXiv:2612.27948v1 Announce Type: new Abstract: We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "a5b8d9b511350f7eeeddd5250257ec8374dd4f85c9582e67fa1498e45a6c77ca",
+      "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+      "url": "https://arxiv.org/abs/2612.27881",
+      "summary": "arXiv:2612.27881v1 Announce Type: cross Abstract: Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "8668168501416f9cd006d9d05a4354704f1d3a6c858ffd4e0487d0a877c34116",
+      "title": "AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective",
+      "url": "https://arxiv.org/abs/2612.28485",
+      "summary": "arXiv:2612.28485v1 Announce Type: new Abstract: Natural-language directives (e.g., SOPs, reusable skills, and safety policies) have become the primary way to…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "8247a64eb08559171880b80c7dd6d7a4aa596e46378cb25cb11285f1ebf78c79",
+      "title": "A Compiler for Position-independent KV Cache Reuse",
+      "url": "https://arxiv.org/abs/2612.28635",
+      "summary": "arXiv:2612.28635v1 Announce Type: new Abstract: We provide a programming languages foundation for writing and mechanically optimizing programs that call Language…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "70e056f067c75cc01b399f1eac80d52254d90a9ca30833d45d1c5574f84b6715",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "69d2b3f56d75770698523b3391a8c6dcae790db2ae70bdd623ab63928dda9387",
+      "title": "A survey of AMLs in stochastic programming",
+      "url": "https://arxiv.org/abs/2612.28591",
+      "summary": "arXiv:2612.28591v1 Announce Type: cross Abstract: Algebraic modelling languages (AMLs) let analysts state mathematical programs innotation close to the mathematics and…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "6997a98adf62ba87f03d9284411b7ac2ce760ed412a7530117ed4fcf9b9e3077",
+      "title": "Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing",
+      "url": "https://arxiv.org/abs/2612.24412",
+      "summary": "arXiv:2612.24412v2 Announce Type: replace Abstract: Orthogonal persistence, migration of processes across heterogeneous machines, live reoptimization, dynamic software upgrades and fine-grained…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "68e30219acd6e7ebc8107f2b57e0d4711cc4def0d2e67a1e1de7404587ab861c",
+      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "url": "https://arxiv.org/abs/2612.27996",
+      "summary": "arXiv:2612.27996v1 Announce Type: new Abstract: A developer driving a coding agent such as Claude Code from many terminals has dozens…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "56b04cfec6321c9d7751a86c209b84ebf732bccf262e91bbaf0353dae0a48cc2",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "url": "https://arxiv.org/abs/2612.28288",
+      "summary": "arXiv:2612.28288v1 Announce Type: new Abstract: Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "3f37ada1285347c8d82e60e527e383a6e9d95136d3a17aadbd2a13a9442c9879",
+      "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+      "url": "https://arxiv.org/abs/2612.29125",
+      "summary": "arXiv:2612.29125v1 Announce Type: cross Abstract: Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort,…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "03c100cebf0a071cf92688bb4b69fa5d29e5a15f5d97a6d8a820eb6c0a27c9de",
+      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
+      "url": "https://arxiv.org/abs/2612.28434",
+      "summary": "arXiv:2612.28434v1 Announce Type: cross Abstract: A computational storage study requires more than an executable flow model. Researchers must decide which…",
+      "published": "2026-12-18T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
     {
       "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
       "title": "HerringtonDarkholme/hd-lang",
@@ -196,10 +336,10 @@
     },
     {
       "id": "7aef09a060ab12b907335955ed000468eafc62be08706e9c92d9676c0dcc95cb",
-      "title": "Rolling Release 0.2026.12.17.0f30852",
+      "title": "release/rolling/0.2026.12.17.0f30852",
       "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.17.0f30852",
-      "summary": "Rolling release from Continuous Integration",
-      "published": "2026-12-17T21:24:02+00:00",
+      "summary": "release release/rolling/0.2026.12.17.0f30852",
+      "published": "2026-12-17T21:24:01+00:00",
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
@@ -305,116 +445,6 @@
       "source": "Lean 4"
     },
     {
-      "id": "f0eda29e38cac9aa62940cbb06d7bba1c3e93a3a228d8ce8ac2a78133a0b8149",
-      "title": "Same Pattern, Different Answer: Reference Semantics, Separation Thresholds, and Cross-Engine Conformance for GQL and SQL/PGQ Path Patterns",
-      "url": "https://arxiv.org/abs/2609.23032",
-      "summary": "arXiv:2609.23032v2 Announce Type: replace-cross Abstract: ISO/IEC 39075:2024 (GQL) and ISO/IEC 9075-16:2023 (SQL/PGQ) standardize a shared Graph Pattern Matching Language (GPML)…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "c5cfef85c2de6778d5d399edebca93ba5e2213fa7e8516191e5f3f96e9c0d41f",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress.…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "bdba044907bba8a388c4ad579db235f9b2241139317fb754a9e7e83a071f476a",
-      "title": "Learning Latent Specifications from Structural Peers",
-      "url": "https://arxiv.org/abs/2612.25449",
-      "summary": "arXiv:2612.25449v1 Announce Type: cross Abstract: Evaluating software correctness, from testing to formal verification, requires validating a program against a complete…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "9c072f7cc1b7c77d8ad63de4bef82823d6c6ebd965c94e0eae03a7c128811420",
-      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
-      "url": "https://arxiv.org/abs/2612.25847",
-      "summary": "arXiv:2612.25847v1 Announce Type: cross Abstract: Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "90c16e8dc79b63f475e08ef05f085dc4affd6f57e525ba34f8867dfa520ab157",
-      "title": "Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation",
-      "url": "https://arxiv.org/abs/2609.16937",
-      "summary": "arXiv:2609.16937v4 Announce Type: replace-cross Abstract: On-policy distillation (OPD) has emerged as an effective approach for large language model post-training, yet…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "6ff4b821bee257b03d0cda968f7d1375f949f39394a019ae063892f8023379b3",
-      "title": "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?",
-      "url": "https://arxiv.org/abs/2612.25206",
-      "summary": "arXiv:2612.25206v1 Announce Type: cross Abstract: Production kernel optimization aims to improve an existing implementation while preserving its interfaces and tested…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "40c3f2c3581dbb993fb8bd8779ea913ddb738135b6c3813efe47eb2aebc90e32",
-      "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
-      "url": "https://arxiv.org/abs/2612.26905",
-      "summary": "arXiv:2612.26905v1 Announce Type: cross Abstract: LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "3e189194fb4594f5151a4492a22489cbed6e88210a3eea19cff5afa113b60c94",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "38802a97ee718556bb88b9ca3d20883c7233e5cad30929092d568104144f4ffd",
-      "title": "Tailor: Compiling Triton and PyTorch for a Configurable Open GPU",
-      "url": "https://arxiv.org/abs/2612.25381",
-      "summary": "arXiv:2612.25381v1 Announce Type: cross Abstract: Supporting machine learning (ML) frameworks on configurable open GPUs entails substantial compiler development and maintenance…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "1f32d81d448901ed113cabfda3143ebebe1b5d051bad3324991d4ab57372a586",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "url": "https://arxiv.org/abs/2612.26709",
-      "summary": "arXiv:2612.26709v1 Announce Type: cross Abstract: In code-driven world models, coding agents author a world as an executable program whose coarse…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "1592db8a7309e2ef2a9e51e2cf36b9e9ac6b17c5da55f5207549d723b4dd062f",
-      "title": "Dependent Multiplicities in Dependent Linear Type Theory",
-      "url": "https://arxiv.org/abs/2507.08759",
-      "summary": "arXiv:2507.08759v5 Announce Type: replace Abstract: We present a dependent linear type theory in which the multiplicity of a variable---i.e., the…",
-      "published": "2026-12-17T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
       "id": "82b829149021e5201d105cc8e2be8d86417aef86ec0bd46c6b8270919c97ea4a",
       "title": "nightly-2026.12.17-ab0f217",
       "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.17-ab0f217",
@@ -490,16 +520,6 @@
       "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.15.b7f05e1",
       "summary": "release release/rolling/0.2026.12.15.b7f05e1",
       "published": "2026-12-15T19:58:31+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Verus"
-    },
-    {
-      "id": "4e09f347875765ab5182f1dc871dad1bf55312fc35ae1f48360d8e306006ed75",
-      "title": "release/rolling/0.2026.12.15.eafa48b",
-      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.15.eafa48b",
-      "summary": "release release/rolling/0.2026.12.15.eafa48b",
-      "published": "2026-12-15T16:11:46+00:00",
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
@@ -693,16 +713,6 @@
       "topic": "Languages",
       "evidence": "official",
       "source": "Inside Rust"
-    },
-    {
-      "id": "5fa307f1f3bdd0c8cd2c3b21d50e0c22646b44e796f673885986a78e266d9944",
-      "title": "1.0.8-rc1",
-      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.8-rc1",
-      "summary": "Merge pull request #5058 from lightpanda-io/orderfile-regen orderfile: regenerate the hot-code profile",
-      "published": "2026-12-09T11:18:57+00:00",
-      "topic": "Browser tooling",
-      "evidence": "release",
-      "source": "Lightpanda"
     },
     {
       "id": "15e5da277d96a881bbf0c7a3949ebce6c55bead8438636ae1628c9600fdb9280",
