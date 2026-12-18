@@ -1,0 +1,1618 @@
+{
+  "schema": 1,
+  "edition_at": "2026-12-18T05:05:58+00:00",
+  "checked_at": "2026-12-18T04:42:05+00:00",
+  "source_count": 27,
+  "items": [
+    {
+      "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
+      "title": "HerringtonDarkholme/hd-lang",
+      "url": "https://github.com/HerringtonDarkholme/hd-lang",
+      "summary": "Rustic Effects on Pythonic Goland",
+      "published": "2026-12-18T04:36:35+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "772a9708fbc9c3457e23cf563ec81254ab7793867d02d35e9ccc97cb4eb652e9",
+      "title": "nightly-2026.12.18-ab0f217",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.18-ab0f217",
+      "summary": "What's Changed Update Charon by @N1ark in #1651 Full Changelog : nightly-2026.12.12-b89ab1e...nightly-2026.12.18-ab0f217",
+      "published": "2026-12-18T04:36:27+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "b5c542f9ead215b04ad743193be2d37db4b1656dab750755332e8483c3fa2e90",
+      "title": "dawnlang-org/dawn-lang",
+      "url": "https://github.com/dawnlang-org/dawn-lang",
+      "summary": "Self-hosted functional language with explicit effects. Compiles to JVM bytecode, C, and NVIDIA GPU kernels via cuTile.",
+      "published": "2026-12-18T04:18:14+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "73870843cbd6bc5be4c76d0f07422284bb9deae1f139b42b48be38a0b33adb7c",
+      "title": "vx-lang/Vx",
+      "url": "https://github.com/vx-lang/Vx",
+      "summary": "Vx: one language, every chip.",
+      "published": "2026-12-18T04:07:28+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "f8d2a6caaa1b420261785f9c9578307b522f28dc7c5f0102366f4f436f9c9bf1",
+      "title": "justrach/firelang",
+      "url": "https://github.com/justrach/firelang",
+      "summary": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets…",
+      "published": "2026-12-18T03:56:02+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "2c46f430c986048e35438537ac04c3dc578b5a6a891027965b6ffaa173a1c75c",
+      "title": "ehsanmok/flare",
+      "url": "https://github.com/ehsanmok/flare",
+      "summary": "Full Networking Stack for Mojo🔥",
+      "published": "2026-12-18T02:48:27+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "fd0c653463b6536c22b0102bc4c810892e5b8866e32311e66c2c29b689af4ca1",
+      "title": "gonsolo/Gonzales",
+      "url": "https://github.com/gonsolo/Gonzales",
+      "summary": "Rendering Disney's Moana in Mojo",
+      "published": "2026-12-18T02:08:01+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "ea073de922b8d8f2072b99be6334f96eea1a3ff47443bc830a250da961614c74",
+      "title": "Mojo-Numerics-and-Algorithms-group/NuMojo",
+      "url": "https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo",
+      "summary": "NuMojo is a library for numerical computing in Mojo 🔥 similar to numpy in Python.",
+      "published": "2026-12-18T01:56:07+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "5623420651c0d9553861b6542d8d3fcd92ce56950d3da7d82dd7dc9ce688740b",
+      "title": "iyilang/iyi",
+      "url": "https://github.com/iyilang/iyi",
+      "summary": "A friendly, fast programming language for people and their agents.",
+      "published": "2026-12-18T01:46:15+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "d12d66887d8dca2c1813c5db919ca227b06f974c3f005832b17e485e3547d852",
+      "title": "isaactoslow1313/when-do-rules",
+      "url": "https://github.com/isaactoslow1313/when-do-rules",
+      "summary": "Best Open WHEN/DO Rule Engine for Web micro:bit Roblox 2026",
+      "published": "2026-12-18T01:20:02+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "264ea994270e6f4a2eb4eee5e021b3ffe26ce6bf596012c84ada0e9100261b09",
+      "title": "Note a function value's shrinks for the defers open where it runs",
+      "url": "https://github.com/aardappel/goose/commit/be0d98b28070d8b6538fd9ea295ee9ea14f0747d",
+      "summary": "Note a function value's shrinks for the defers open where it runs A body a defer calls through a function…",
+      "published": "2026-12-18T00:22:23+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "5ab3a3ee037646a6a3e4beb133736c89d53a5ecc7bc8954cb2ce60f65d00fbc2",
+      "title": "Take the slice behind a reference to a root struct's field from its s…",
+      "url": "https://github.com/aardappel/goose/commit/352bf4e5d5ee56a346377d975c67ab5cd298c899",
+      "summary": "Take the slice behind a reference to a root struct's field from its stores A root struct's slice field has…",
+      "published": "2026-12-18T00:22:09+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "3e5e2b12c8475f842448a243e8f20d7178df1668829b2a7d525ef4f8e7ff4442",
+      "title": "Count only shrinks of the same array type against a balanced call",
+      "url": "https://github.com/aardappel/goose/commit/905cb20f3ee6556b4ee1c5d1bdae7e5fa5bf555e",
+      "summary": "Count only shrinks of the same array type against a balanced call A callee's balanced shrink was taken as unbalanced…",
+      "published": "2026-12-18T00:22:09+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "28fbc2dfc48466ce40e91532588e96bbb76fa0ffc887b676313b671499eab7af",
+      "title": "Judge a deferred grow-only shrink again at each exit that runs it",
+      "url": "https://github.com/aardappel/goose/commit/16cf8359524a0cfcffc586fa2e4d044046dfd58a",
+      "summary": "Judge a deferred grow-only shrink again at each exit that runs it A defer body is checked where the defer…",
+      "published": "2026-12-18T00:22:09+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "c104c968225f9c6c3a3cbd537b6fc61b3bd1ed319bd38083fd9ff4191805e4da",
+      "title": "Refuse a recursive cycle's stores and block returns of storage a back…",
+      "url": "https://github.com/aardappel/goose/commit/024d5d923178129c45bcd0089aae24eb89451bc3",
+      "summary": "Refuse a recursive cycle's stores and block returns of storage a back edge reached elsewhere A parameter a call back…",
+      "published": "2026-12-18T00:22:01+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "70c832e5f34b4e702d2a30e642d50325b6dcad9d709d7408ccc72f5cc7439448",
+      "title": "Track generated-C dependencies in Make and Ninja (#573)",
+      "url": "https://github.com/aardappel/goose/commit/cb86df3790c4eaf88984d248ffa3cfefec3b559e",
+      "summary": "Track generated-C dependencies in Make and Ninja (#573) * Write Make and Ninja dependencies for generated C Track transitive Goose…",
+      "published": "2026-12-17T23:50:44+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "5289ece8597c4ee2482e60c3359002dc9685d0d3bcdf18bf2a3c66bc239508a5",
+      "title": "modular/modular-community",
+      "url": "https://github.com/modular/modular-community",
+      "summary": "A repo to hold community-submitted rattler-build recipes, to make community packages available via the modular-community prefix.dev channel",
+      "published": "2026-12-17T23:33:40+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "72db8d129aab207556826b252e05be8e849a63983e0349635f4c83f7219e81de",
+      "title": "ehsanmok/json",
+      "url": "https://github.com/ehsanmok/json",
+      "summary": "High-performance JSON library for Mojo🔥 with GPU acceleration",
+      "published": "2026-12-17T22:03:26+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "75c12c28c43c05742fc8313bb6673ec62a0a8559a066a045db3696ac5bad46fc",
+      "title": "forfudan/decimo",
+      "url": "https://github.com/forfudan/decimo",
+      "summary": "An arbitrary-precision integer, decimal, binary floating-point, and rational library for Mojo, written in pure Mojo, with a 128-bit fixed-point decimal…",
+      "published": "2026-12-17T21:45:48+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "7aef09a060ab12b907335955ed000468eafc62be08706e9c92d9676c0dcc95cb",
+      "title": "Rolling Release 0.2026.12.17.0f30852",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.17.0f30852",
+      "summary": "Rolling release from Continuous Integration",
+      "published": "2026-12-17T21:24:02+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "7cc69343456c454b5cf681a672e12d190a1b96c242cdb42dbbf6a1d28bbf852d",
+      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121718, MAX 27.1.0.dev20…",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/04581bf9684c5a3f3a3ed25fee6ba2e9b5abc49c",
+      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121718, MAX 27.1.0.dev2026121718",
+      "published": "2026-12-17T20:30:42+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
+    {
+      "id": "a3ef5fa5946df2b484b62719c3b0df9145def9ac4ea8fb67800db4f618f94115",
+      "title": "release/rolling/0.2026.12.17.871c6fa",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.17.871c6fa",
+      "summary": "release release/rolling/0.2026.12.17.871c6fa",
+      "published": "2026-12-17T20:00:17+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "78e6aa4a6b093c8c79da26008765fa9774dde298e22903286223a14b55e1f65c",
+      "title": "MAX 26.8 / Mojo 1.3.0",
+      "url": "https://github.com/modular/modular/releases/tag/max%2Fv26.8.0",
+      "summary": "In MAX 26.8, we've added support for several new models, including Kimi K3 and K3.1, Mistral Large 4, Muse-Spark-Open, Hy4,…",
+      "published": "2026-12-17T18:04:30+00:00",
+      "topic": "Languages",
+      "evidence": "release",
+      "source": "Mojo and MAX"
+    },
+    {
+      "id": "7dfc2aa88e30a2d53419f3b8d3639695cc70c0fdddccf74c0f10349952a7b4cd",
+      "title": "release/rolling/0.2026.12.17.0cb6361",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.17.0cb6361",
+      "summary": "release release/rolling/0.2026.12.17.0cb6361",
+      "published": "2026-12-17T18:03:47+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "4ce55535b065fcd4cd706edef21da7b23d4892ca1bae215d3f59239724e3acd7",
+      "title": "mojo/v1.3.0: [Copybara] Export Mach, tokenizer and formatspec on the 26.8 branch",
+      "url": "https://github.com/modular/modular/releases/tag/mojo%2Fv1.3.0",
+      "summary": "Cherry-picks the Mach, fast tokenizer and formatspec source export onto the 26.8 release branch, with the open-source Mach build turned…",
+      "published": "2026-12-17T18:03:31+00:00",
+      "topic": "Languages",
+      "evidence": "release",
+      "source": "Mojo and MAX"
+    },
+    {
+      "id": "a7a631fe70f2aaef74aa4584ea6dbbe7cf1c6e6aeb00e6a27822288d8ca0a893",
+      "title": "v4.37.1",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.1",
+      "summary": "This is the v4.37.1 release of Lean. View the release notes for more information.",
+      "published": "2026-12-17T17:55:33+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "5aa7a030294bc868429675ce1e4cbb4def36a385be857c00b4b58cbc5a277313",
+      "title": "Firecracker v1.19.0",
+      "url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.19.0",
+      "summary": "Added PCI device passthrough with VFIO. PCIe device hotplug auto-discovery: no manual bus rescan after hot-plugging. User-configurable virtio-block multiqueue (new…",
+      "published": "2026-12-17T16:41:08+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Firecracker"
+    },
+    {
+      "id": "3d2c29dca13a0afc942def858b21d11c7473ebc5023e912280653f0c4a183fc2",
+      "title": "NanoRSS v0.2.8",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.8",
+      "summary": "English Fixed Subscriptions: Unsubscribe did nothing, from a subscription's editor and from the bulk toolbar alike. The settings page undid…",
+      "published": "2026-12-17T13:25:46+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "64776c90368fb7f5cd0592eaf0d629dd0a0877fe4055de45071e89074d1ed0c1",
+      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121709, MAX 27.1.0.dev20…",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/1057d294cc9d88e8cc19821a13c0f2dbfd489b6d",
+      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121709, MAX 27.1.0.dev2026121709",
+      "published": "2026-12-17T11:49:39+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
+    {
+      "id": "f7e676c073184a7af0e9b211092a044f973730888a3dab781726e6940f53f98d",
+      "title": "v4.38.0-rc1",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1",
+      "summary": "This is release candidate 1 for the v4.38.0 release of Lean. View the release notes for more information.",
+      "published": "2026-12-17T10:48:00+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "f0eda29e38cac9aa62940cbb06d7bba1c3e93a3a228d8ce8ac2a78133a0b8149",
+      "title": "Same Pattern, Different Answer: Reference Semantics, Separation Thresholds, and Cross-Engine Conformance for GQL and SQL/PGQ Path Patterns",
+      "url": "https://arxiv.org/abs/2609.23032",
+      "summary": "arXiv:2609.23032v2 Announce Type: replace-cross Abstract: ISO/IEC 39075:2024 (GQL) and ISO/IEC 9075-16:2023 (SQL/PGQ) standardize a shared Graph Pattern Matching Language (GPML)…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "c5cfef85c2de6778d5d399edebca93ba5e2213fa7e8516191e5f3f96e9c0d41f",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress.…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "bdba044907bba8a388c4ad579db235f9b2241139317fb754a9e7e83a071f476a",
+      "title": "Learning Latent Specifications from Structural Peers",
+      "url": "https://arxiv.org/abs/2612.25449",
+      "summary": "arXiv:2612.25449v1 Announce Type: cross Abstract: Evaluating software correctness, from testing to formal verification, requires validating a program against a complete…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "9c072f7cc1b7c77d8ad63de4bef82823d6c6ebd965c94e0eae03a7c128811420",
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "url": "https://arxiv.org/abs/2612.25847",
+      "summary": "arXiv:2612.25847v1 Announce Type: cross Abstract: Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "90c16e8dc79b63f475e08ef05f085dc4affd6f57e525ba34f8867dfa520ab157",
+      "title": "Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2609.16937",
+      "summary": "arXiv:2609.16937v4 Announce Type: replace-cross Abstract: On-policy distillation (OPD) has emerged as an effective approach for large language model post-training, yet…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "6ff4b821bee257b03d0cda968f7d1375f949f39394a019ae063892f8023379b3",
+      "title": "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?",
+      "url": "https://arxiv.org/abs/2612.25206",
+      "summary": "arXiv:2612.25206v1 Announce Type: cross Abstract: Production kernel optimization aims to improve an existing implementation while preserving its interfaces and tested…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "40c3f2c3581dbb993fb8bd8779ea913ddb738135b6c3813efe47eb2aebc90e32",
+      "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+      "url": "https://arxiv.org/abs/2612.26905",
+      "summary": "arXiv:2612.26905v1 Announce Type: cross Abstract: LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "3e189194fb4594f5151a4492a22489cbed6e88210a3eea19cff5afa113b60c94",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "38802a97ee718556bb88b9ca3d20883c7233e5cad30929092d568104144f4ffd",
+      "title": "Tailor: Compiling Triton and PyTorch for a Configurable Open GPU",
+      "url": "https://arxiv.org/abs/2612.25381",
+      "summary": "arXiv:2612.25381v1 Announce Type: cross Abstract: Supporting machine learning (ML) frameworks on configurable open GPUs entails substantial compiler development and maintenance…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "1f32d81d448901ed113cabfda3143ebebe1b5d051bad3324991d4ab57372a586",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "url": "https://arxiv.org/abs/2612.26709",
+      "summary": "arXiv:2612.26709v1 Announce Type: cross Abstract: In code-driven world models, coding agents author a world as an executable program whose coarse…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "1592db8a7309e2ef2a9e51e2cf36b9e9ac6b17c5da55f5207549d723b4dd062f",
+      "title": "Dependent Multiplicities in Dependent Linear Type Theory",
+      "url": "https://arxiv.org/abs/2507.08759",
+      "summary": "arXiv:2507.08759v5 Announce Type: replace Abstract: We present a dependent linear type theory in which the multiplicity of a variable---i.e., the…",
+      "published": "2026-12-17T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "82b829149021e5201d105cc8e2be8d86417aef86ec0bd46c6b8270919c97ea4a",
+      "title": "nightly-2026.12.17-ab0f217",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.17-ab0f217",
+      "summary": "What's Changed Update Charon by @N1ark in #1651 Full Changelog : nightly-2026.12.12-b89ab1e...nightly-2026.12.17-ab0f217",
+      "published": "2026-12-17T04:31:21+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "d4921f0b960bfd5ceb2370ae3963f63ab137db0d5ec2dcfd02f17dcbf2771307",
+      "title": "Announcing rustup 1.29.4",
+      "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+      "summary": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust…",
+      "published": "2026-12-17T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
+      "id": "545e2d81d46e0446e5f66a151faa7a828eb0d6d3682ca5e426c8137beb70d4ab",
+      "title": "Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
+      "url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
+      "summary": "MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
+      "published": "2026-12-17T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "4ca0a1dc420e13c4812bdc419c8b53b324da9f104296927f075ca850de417378",
+      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121615, MAX 27.1.0.dev20…",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/c829a2a73e71d5650564b8f60f606334265711bd",
+      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121615, MAX 27.1.0.dev2026121615",
+      "published": "2026-12-16T17:57:26+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
+    {
+      "id": "3f68ef0f19c1b15f3a78824411815fdfe69840dc7a49c44549609e5769f523d7",
+      "title": "release/rolling/0.2026.12.16.6e62e81",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.16.6e62e81",
+      "summary": "release release/rolling/0.2026.12.16.6e62e81",
+      "published": "2026-12-16T11:50:35+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "9bcb895a5205f1d085b90de0a4e1b69a54e12f0620e9cfc2f4d52133eb9bb43b",
+      "title": "1.0.10-rc1",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.10-rc1",
+      "summary": "Merge pull request #5225 from lightpanda-io/orderfile-regen orderfile: regenerate the hot-code profile",
+      "published": "2026-12-16T11:41:43+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "e69d1edae22ba0f4423efe3e7de078bfac612be8d4ad34c549468ad245d5bce9",
+      "title": "nightly-2026.12.16-ab0f217",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.16-ab0f217",
+      "summary": "What's Changed Update Charon by @N1ark in #1651 Full Changelog : nightly-2026.12.12-b89ab1e...nightly-2026.12.16-ab0f217",
+      "published": "2026-12-16T04:35:22+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "495a3e1a73ad71585a2cd87b2482dfc07e694617123e1c9be0b2e71b59e4a698",
+      "title": "release/rolling/0.2026.12.15.b7f05e1",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.15.b7f05e1",
+      "summary": "release release/rolling/0.2026.12.15.b7f05e1",
+      "published": "2026-12-15T19:58:31+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "4e09f347875765ab5182f1dc871dad1bf55312fc35ae1f48360d8e306006ed75",
+      "title": "release/rolling/0.2026.12.15.eafa48b",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.15.eafa48b",
+      "summary": "release release/rolling/0.2026.12.15.eafa48b",
+      "published": "2026-12-15T16:11:46+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "477dec1df58746fdb6d6ad35caed78c8df573370ae81dbb391f4df6773e4f313",
+      "title": "v4.37.0",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0",
+      "summary": "This is the v4.37.0 release of Lean. View the release notes for more information.",
+      "published": "2026-12-15T12:08:38+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "55efcb8a48e50b99dad4db4168cc610ff6730ed0a66c3bbefac88386a2305ea7",
+      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121505, MAX 27.1.0.dev20…",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/1c06b817cac3e6f15a8f333d3df7380f28da1d8b",
+      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121505, MAX 27.1.0.dev2026121505",
+      "published": "2026-12-15T07:41:27+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
+    {
+      "id": "208eb859e5b18ef6caa045abb8eb68756bc3e5e3396479b8371b2a1592b23dbd",
+      "title": "[Docs] Use present-tense verbs in example docstrings",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/1d1e839829229aa55867232e3b677373173d0fa1",
+      "summary": "[Docs] Use present-tense verbs in example docstrings Docstring summaries in the Mojo manual code samples, the GPU puzzles, Mojo Quest,…",
+      "published": "2026-12-15T07:40:11+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
+    {
+      "id": "c64b43e099ed5c2b6af99cfe457c4a34ecd150d29090d4bc8244ea5634dfe197",
+      "title": "NanoRSS v0.2.7",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.7",
+      "summary": "English Fixed Public page: the 「Subscribe」 label in front of the feed formats now sits on the links' baseline (its…",
+      "published": "2026-12-15T04:39:29+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "948fe9cd594c3c1cc24cd3060d97394b23af6e7d6bfc654381f76325a4998182",
+      "title": "nightly-2026.12.15-b89ab1e",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.15-b89ab1e",
+      "summary": "What's Changed Update Charon by @N1ark in #1626 Full Changelog : nightly-2026.12.08-0a8562f...nightly-2026.12.15-b89ab1e",
+      "published": "2026-12-15T04:37:24+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "12a2976456cbdc9ea5ce1ac22189f9050df21f4e1aa03cd1b26dd83f1fe999d6",
+      "title": "Modular: Accelerating hardware bringup in MAX with plugins",
+      "url": "https://www.modular.com/blog/accelerating-hardware-bringup-in-max-with-plugins",
+      "summary": "Accelerating hardware bringup in MAX with plugins",
+      "published": "2026-12-15T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "de6646ec3d6bdda7994a19ffa6927055bf2f6e19fbe6c6c85b59366d572aff93",
+      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121417, MAX 27.1.0.dev20…",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/551b123864da469ca9f80bca40b4a128862728c6",
+      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121417, MAX 27.1.0.dev2026121417",
+      "published": "2026-12-14T19:22:39+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
+    {
+      "id": "c814485db0743dcdf90e0e9f189d84ad50337b1dbdbd617be5378c856925a377",
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "summary": "（＊日本語は英文の後に） Today, Sakana AI is excited to introduce Sakana Code , a high-performance, extensible open-source coding agent, alongside Fugu Max…",
+      "published": "2026-12-14T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
+    },
+    {
+      "id": "b61032180b5467e34c322833d8b1f2c57545cf2047c3f97e472962aabca54848",
+      "title": "1.0.9",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.9",
+      "summary": "Behavior changes MCP: a tool failure is an isError result with a stable code in _meta ( io.lightpanda/errorCode ) instead…",
+      "published": "2026-12-14T14:43:43+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "2718f5b8cdea9d59e07a5860e4f8564bbac9b6688db06911a05e62b1354b4c6c",
+      "title": "NanoRSS v0.2.6",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.6",
+      "summary": "English Performance Borrow UTF-8 full-text pages zero-copy, cap strip_inert upfront buffer capacity, free raw/stripped buffers before Readability parses, and share…",
+      "published": "2026-12-14T13:07:59+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "cd35c00281a6d9c0fc1a8714d298e25ace44153a570f449e04a63e134d5bdec3",
+      "title": "nightly-2026.12.14-b89ab1e",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.14-b89ab1e",
+      "summary": "What's Changed Update Charon by @N1ark in #1626 Full Changelog : nightly-2026.12.08-0a8562f...nightly-2026.12.14-b89ab1e",
+      "published": "2026-12-14T04:28:54+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "a141fc8443a0fac9a6018a62f14a0ba30d9ad7111414b4ebfb11f38b60f689ff",
+      "title": "Modular: Modular Community Grant Program: Ergonomic Data Serialization in Mojo",
+      "url": "https://www.modular.com/blog/modular-community-grant-program-ergonomic-data-serialization-in-mojo",
+      "summary": "Modular Community Grant Program: Ergonomic Data Serialization in Mojo",
+      "published": "2026-12-14T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "3643d71410e2ff8f3ce79bd19062a4895fe36bc01071da9d38b682f709eeb798",
+      "title": "nightly-2026.12.13-b89ab1e",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.13-b89ab1e",
+      "summary": "What's Changed Update Charon by @N1ark in #1626 Full Changelog : nightly-2026.12.08-0a8562f...nightly-2026.12.13-b89ab1e",
+      "published": "2026-12-13T04:40:05+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "5301c69d982e2711da1a421ea7bfe4d838d6ea081b20f772b18896a941f46703",
+      "title": "1.0.9-rc1",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.9-rc1",
+      "summary": "Merge pull request #5130 from lightpanda-io/orderfile-regen orderfile: regenerate the hot-code profile",
+      "published": "2026-12-12T15:50:54+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "cd9c718c304ef29a492ce362a17886e5f0f7a74e7ac6173a8c4d201591a26104",
+      "title": "1.0.8",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.8",
+      "summary": "Behavior changes --obey-robots blocks more URLs: rules with a query string ( Disallow: /*?title= ) now match, and a User-agent:…",
+      "published": "2026-12-11T11:50:48+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "587e74dae567bb09c10c04983d65535dbe7757b1d9fdea300e7136cbac9a7ec4",
+      "title": "1.0.8-rc2",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.8-rc2",
+      "summary": "No content.",
+      "published": "2026-12-11T07:26:32+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "efb8945c2d5181a3242bdc3952c775a723a011f8843386e968de1b27b78e32ed",
+      "title": "Bend 2.0.41",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.41",
+      "summary": "CLI errors show the source file, line and column (PR #2208 by sebastian-griego); an error in a def with a…",
+      "published": "2026-12-10T16:27:07+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Bend 2"
+    },
+    {
+      "id": "0f8f653941b3f6614177b799d5c03f0050c519dba10207ed3e6ca0b83dd3cdcc",
+      "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "summary": "（English Announcement Below.） Sakana AIは、株式会社日立製作所と、サイバーセキュリティおよびソブリンAIに関する戦略的アライアンスを締結しました。フィジカルAIを社会インフラや産業の現場に安全に実装していくための取り組みです。 サイバー防御では、セキュリティ特化のLLM基盤「Sakana Fugu Cyber」と日立のOTシステムに関する知見を組み合わせ、脆弱性の発見から影響分析、修復までの高度化をめざします。修復の適用にあたっては、事業や設備への影響を踏まえ、専門家が最終的に判断します。サイバー防御で得た知見を、AIモデルやAIエージェントのガードレールに継続的に反映する仕組みの構築にも取り組み、AIを活用したサイバー防御とAIそのもののセキュリティを相互に高めていきます。これらの技術は、日立が持つ鉄道、エネルギー、製造などの社会インフラ領域の環境で検証していきます。 ソブリンAI基盤では、Sakana AIが事前学習から自社で手がけ、2027年春に小規模モデルの公開を予定している「Sakana Sawar",
+      "published": "2026-12-10T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
+    },
+    {
+      "id": "29e53e867d208791161f15e846e72ad6ceb587602e4b84ddbff8310307feecc8",
+      "title": "Leadership Council update (December 2026)",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/",
+      "summary": "Hello again from the Rust Leadership Council! We wanted to share an update on what the Council has been working…",
+      "published": "2026-12-10T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Inside Rust"
+    },
+    {
+      "id": "5fa307f1f3bdd0c8cd2c3b21d50e0c22646b44e796f673885986a78e266d9944",
+      "title": "1.0.8-rc1",
+      "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.8-rc1",
+      "summary": "Merge pull request #5058 from lightpanda-io/orderfile-regen orderfile: regenerate the hot-code profile",
+      "published": "2026-12-09T11:18:57+00:00",
+      "topic": "Browser tooling",
+      "evidence": "release",
+      "source": "Lightpanda"
+    },
+    {
+      "id": "15e5da277d96a881bbf0c7a3949ebce6c55bead8438636ae1628c9600fdb9280",
+      "title": "Goose v2026.6",
+      "url": "https://github.com/aardappel/goose/releases/tag/v2026.6",
+      "summary": "Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH;…",
+      "published": "2026-12-08T07:18:18+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Wouter van Oortmerssen’s Goose releases"
+    },
+    {
+      "id": "163e5721de612b29e207d178a369f48aaf4a789686e7e1a9a3381576720954fe",
+      "title": "v0.1.4: Speculative PTC support [experimental]",
+      "url": "https://github.com/alexzhang13/rlm/releases/tag/v0.1.4",
+      "summary": "What's Changed Fix undefined buffers in the book example prompt by @CryptoJones in #192 fix: cap daytona below 1.0 in…",
+      "published": "2026-12-06T22:40:02+00:00",
+      "topic": "Experimental AI",
+      "evidence": "release",
+      "source": "Alex Zhang’s Recursive Language Models"
+    },
+    {
+      "id": "d41b99684b2ac02e1aa7b82d13776a746032e93650228610ab615a0779cdce83",
+      "title": "NanoRSS v0.2.5",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.5",
+      "summary": "English Performance Add a partial unread timeline index (migration 0008_unread_timeline.sql ), cutting unread next-page pagination about 4.4x–5x (148–177µs → 34µs);…",
+      "published": "2026-12-06T11:51:24+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "63d12b377b15905c7df773cc6ac52e0cfdecd3dfb4bd5d2adf05098c79580bc9",
+      "title": "Modular: Announcing Modular Research",
+      "url": "https://www.modular.com/blog/announcing-modular-research",
+      "summary": "Announcing Modular Research",
+      "published": "2026-12-06T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "2503e9889bafca601870e43dbfbe8dafb57730ba30340caff88fe05c7922deec",
+      "title": "NanoRSS v0.2.4",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.4",
+      "summary": "English Performance Skip re-sanitising unchanged entries during feed updates via a raw-input source_hash column (migration 0007 ), cutting repeat sanitiser…",
+      "published": "2026-12-05T06:23:20+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "4ff6076cceffaf6d6cd6793727446043eb280b49e4e845b9c493a8c1ab8dde66",
+      "title": "NanoRSS v0.2.3",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.3",
+      "summary": "English Performance Much lower peak memory. In a new load test that mimics a day of use (120 feeds on…",
+      "published": "2026-12-04T20:40:45+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "04a9c5e4a4083281b33562a665074f47c6fa4738c75cfe3b7ba37cd1ad15944f",
+      "title": "Goose v2026.5",
+      "url": "https://github.com/aardappel/goose/releases/tag/v2026.5",
+      "summary": "Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH;…",
+      "published": "2026-12-02T22:38:39+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Wouter van Oortmerssen’s Goose releases"
+    },
+    {
+      "id": "9503b86168a86bbdbd6f047745ff9f94ebb897c6768c2019bd4490c2ff29ac0f",
+      "title": "v4.37.0-rc2",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
+      "summary": "This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.",
+      "published": "2026-12-02T17:43:28+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "5f9af5391c89ef8c8efe5fdbac79f6371f98a75badbca0b5283ea65f47c82550",
+      "title": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
+      "url": "https://sakana.ai/startup-program/",
+      "summary": "（English Announcement Below.） Sakana AIは本日、創業初期のスタートアップがSakana AIのモデルを使って開発を始められる「Sakana Startup Program」を開始しました。初のエコシステムパートナーとして、グローバルなアーリーステージ投資家のAntlerが参画します。対象となるAntlerの投資先企業は、Sakana AIのAPIクレジットを1社あたり最大1,500米ドル分（有効期間6ヶ月）申請できます。クレジットはSakana Fugu MaxとSakana Namazuに使えます。 申請方法: Antlerの投資先企業は、Antlerの特典プラットフォームから申請できます。Antlerが提供する特典の概要は、Antler Perks（ https://perks.antler.co/ ）で公開されています。 なぜスタートアップなのか 創業初期のチームは、限られた資金と時間のなかで、アイデアを顧客が使えるプロダクトに変えていきます。その過程で使うモデルは、タスクに応じて最適なものを選べること",
+      "published": "2026-12-02T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
+    },
+    {
+      "id": "e6daacff6eca21333bb13e714f52eab1d15ee7a6ab538d6ced7fe6fcebccce0c",
+      "title": "Sakana AIアプリをリリースしました",
+      "url": "https://sakana.ai/sakana-ai-app/",
+      "summary": "（English Announcement Below.） Sakana AIは本日、公式モバイルアプリ「Sakana AIアプリ」をApp StoreおよびGoogle Playで公開しました。日々の調べものからアイデアの壁打ちまで、これまでWebで提供してきた「Sakana Chat」を、手元のスマートフォンでご利用いただけます。ダウンロードは無料です。日本、米国、カナダ、オーストラリア、ニュージーランド、台湾、韓国、シンガポールでご利用いただけます。 なぜモバイルアプリなのか 3月に公開 したSakana Chatは、様々な場面で利用されてきました。調べものやメール・資料の下書き、会話を通じた企画のブラッシュアップなど、さまざまな場面で活用されてきました。日々の利用が広がるにつれ、「移動中でも続きを読みたい」「思いついた瞬間にすぐ聞きたい」「もっと気軽に手元で使いたい」といった声をいただくようになりました。そうしたご要望にお応えするため、まずはブラウザ版と同じ機能を、そのままモバイルアプリとしてリリースしました。Web版のSakana Ch",
+      "published": "2026-12-01T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
+    },
+    {
+      "id": "2a9388e6cf127ac1699a2940c1b0d7d0e74db4a3bdf876d321e23fd5dee946d5",
+      "title": "v0.23.0-pre.3",
+      "url": "https://github.com/tracel-ai/burn/releases/tag/v0.23.0-pre.3",
+      "summary": "What's Changed feat(config): add per-field #[config(into)] ( #6446 ) @laggui chore: bump cubecl and cubek for Destination::finish ( #6454 )…",
+      "published": "2026-11-30T21:45:09+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Burn"
+    },
+    {
+      "id": "d2af4934ecaebc7666ce78c84afb04e26e8ae648dd269347098fc76513f63c05",
+      "title": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
+      "url": "https://sakana.ai/sakana-defense/",
+      "summary": "（English Announcement Below.） Sakana AI（本社：東京都港区）は11月27日、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」（以下、Sakana Defense）を設立しました。同領域に求められる極めて高度な開発力と情報保全体制を整備し、防衛・インテリジェンス領域を当社の主軸事業のひとつとして抜本的に強化することが目的です。Sakana Defenseの代表取締役社長には、Sakana AI共同創業者・社長の伊藤錬（いとう・れん）が、取締役COOには、Sakana AI防衛事業本部長の佐藤元紀（さとう・もとき）が就任しました。 写真左：伊藤錬、写真右：佐藤元紀 日本を取り巻く安全保障環境は一段と厳しさを増しています。陸海空をはじめとする既存の領域に加え、サイバー、宇宙、認知などの新たな領域での脅威が現実のものとなり、AI、無人アセットといったテクノロジーの急速な進展で戦い方そのものが大きく変わりつつあります。膨大な情報の収集・処理・分析・統合や、複雑な状況把握に基づく効率的で",
+      "published": "2026-11-29T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
+    },
+    {
+      "id": "dd7571e60edbe9c21fe7437bfc39f9416b47c45b96827c54a66d4c9df8730e29",
+      "title": "Announcing Rust 1.100.1",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "summary": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering…",
+      "published": "2026-11-27T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
+      "id": "a3e2f37294cfcf05d533c1488eb106c6478a771fc110bc27a9c5bda634c4d4e5",
+      "title": "Sakana Marlinアップデート：調査の深さと速さを引き上げる新モード「Twilight 2.0」「Midnight 2.0」と、スライド出力の刷新",
+      "url": "https://sakana.ai/marlin-update-2/",
+      "summary": "（English Announcement Below.） Sakana AIは本日、「 Sakana Marlin 」をアップデートし、調査の深さ・速さ・広さを引き上げる2つの新モード「Twilight 2.0」「Midnight 2.0」を追加しました。あわせて、Microsoft PowerPoint形式でのスライド出力機能も大幅に刷新しています。 Twilight 2.0：より短時間で、多角的な検討を Midnight 2.0：最も広い視野で、新たな発見を なお、従来のSakana Marlinは、軽量な「Sunlight」モードとして引き続きご利用いただけます。 海は、深さによってその姿を変えます。太陽の光が届く浅い層は「Sunlight zone」、わずかな光だけが届く層は「Twilight zone」、そして光がまったく届かない深い層は「Midnight…",
+      "published": "2026-11-25T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
+    },
+    {
+      "id": "2e19253995243cec28ed3b9f8081261229940daf8603d9bcc93273d67a6881d6",
+      "title": "Rust All Hands 2027",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/11/23/all-hands-2027/",
+      "summary": "The Rust All Hands 2027 will again take place in Utrecht, the Netherlands as part of RustWeek 2027 , hosted…",
+      "published": "2026-11-23T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Inside Rust"
+    },
+    {
+      "id": "269a34576bbe2312e5f06e4006913ae75c50baafae85733d4c5cfb4a6a096561",
+      "title": "Modular: Reintroducing MAX’s Module",
+      "url": "https://www.modular.com/blog/reintroducing-max-module",
+      "summary": "Reintroducing MAX’s Module",
+      "published": "2026-11-19T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "430c4718732eda26318c9c190844b8487d1a01fb8009f9bce9e06b596fe7ff04",
+      "title": "v4.37.0-rc1",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc1",
+      "summary": "This is release candidate 1 for the v4.37.0 release of Lean. View the release notes for more information.",
+      "published": "2026-11-18T13:51:23+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "2ecf1d627ed9979d8cbc4700d924111f3b5d19c16169a75f04ce763da716f9e1",
+      "title": "v4.36.0",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.36.0",
+      "summary": "This is the v4.36.0 release of Lean. View the release notes for more information.",
+      "published": "2026-11-16T16:38:45+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "d1e49eedb9dee1540a6e047f2c51630c2845679ae3909a93bf2ecddcf9701543",
+      "title": "Enabling the parallel frontend on nightly",
+      "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
+      "summary": "TL;DR: We are enabling the parallel frontend of the Rust compiler on nightly by default, to find remaining issues in…",
+      "published": "2026-11-16T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
+      "id": "1c7ee8dcc1394d5b9730f2aeed15e7bb4132df8b69c4ff4f03f14d459da8ea80",
+      "title": "Modular: Modular at LLVM Developers' Meeting 2026",
+      "url": "https://www.modular.com/blog/modular-llvm-dev-meeting-2026",
+      "summary": "Modular at LLVM Developers' Meeting 2026",
+      "published": "2026-11-16T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "9ab435bfd5da65a2c67a83e19c6dc0ddd5ca801a12d4354d2ca4dab6238057c4",
+      "title": "Announcing Rust 1.100.0",
+      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+      "summary": "The Rust team is happy to announce a new version of Rust, 1.100.0. Rust is a programming language empowering everyone…",
+      "published": "2026-11-12T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
+      "id": "6a8c4dac5a5dde0b1ab4e6bb2fc4886af7e9c380df74b78ed0f9dacb9286d301",
+      "title": "Google Summer of Code 2026 results",
+      "url": "https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/",
+      "summary": "The Rust Project participated in Google Summer of Code (GSoC) for the third time this year. This time we had…",
+      "published": "2026-11-11T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
+      "id": "547abd6be21c57005ff2217b0029274f5a9bdc58f5a27775f8a678be27a345ab",
+      "title": "v0.23.0-pre.2",
+      "url": "https://github.com/tracel-ai/burn/releases/tag/v0.23.0-pre.2",
+      "summary": "What's Changed chore(deps): bump actions/checkout from 6 to 7 ( #6280 ) @dependabot [bot] feat(core): stream batches through a split…",
+      "published": "2026-11-09T20:43:15+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Burn"
+    },
+    {
+      "id": "90a9b50fe91dbd43246634e5f57ccbbee42624520db49e63417235bba2862698",
+      "title": "Firecracker v1.18.0",
+      "url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.18.0",
+      "summary": "Added #6393 : Added support for Nitro Sandboxes. Firecracker can now launch and manage isolated VMs that the Nitro Hypervisor…",
+      "published": "2026-11-09T17:27:43+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Firecracker"
+    },
+    {
+      "id": "ba16c63bfa0b39d002b9e30f9c75dbf56ffdd0e7f560b0c71c2600b76ca3b4b3",
+      "title": "Goose v2026.4",
+      "url": "https://github.com/aardappel/goose/releases/tag/v2026.4",
+      "summary": "Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH;…",
+      "published": "2026-11-06T23:23:48+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Wouter van Oortmerssen’s Goose releases"
+    },
+    {
+      "id": "ef8bb8c1ea3cb4042209b8fa52195f232e2b18e5e400dfe5ae3274fb4ddf1344",
+      "title": "Bend 2.0.40",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.40",
+      "summary": "The checker no longer hangs on a proof that a list is its own head <> tail : conversion gave…",
+      "published": "2026-11-06T02:06:29+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Bend 2"
+    },
+    {
+      "id": "0bdc55c8bbdd99ad03a6ffc232a9b9f2be7418a489c059010094c84d00cc41a0",
+      "title": "Announcing rustup 1.29.3",
+      "url": "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
+      "summary": "The rustup team has published a new point release of rustup, 1.29.3. Rustup is the recommended tool to install Rust…",
+      "published": "2026-11-03T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
+      "id": "69ca5015dab68900d000c699c2e24b5007bf88850f955e92a7d36c56a80871b4",
+      "title": "Maintainer spotlight: Anthony Bolden (@Walnut356)",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/11/02/maintainer-spotlight-anthony-bolden-walnut356/",
+      "summary": "There are hundreds of people who maintain the Rust toolchain, often on a volunteer basis on top of another job.…",
+      "published": "2026-11-02T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Inside Rust"
+    },
+    {
+      "id": "ef7612d3667e6371c545fd2a805d34d4e3159460b1d35cf3261d0e8f61f114f3",
+      "title": "v0.23.0-pre.1",
+      "url": "https://github.com/tracel-ai/burn/releases/tag/v0.23.0-pre.1",
+      "summary": "What's Changed chore: bump cubek to 83e2c81, back to git cubecl after the 0.22.0 release ( #5988 ) @louisfd fix(fusion):…",
+      "published": "2026-10-29T14:15:18+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Burn"
+    },
+    {
+      "id": "9301b4774d0b89e0406f753eb8f9ce767c1176f8425f6c9fcabd20507ced9080",
+      "title": "libp2p-identity-v0.3.1: fix(identity): Enable rsa for wasm32 targets (#6137)",
+      "url": "https://github.com/libp2p/rust-libp2p/releases/tag/libp2p-identity-v0.3.1",
+      "summary": "Description For now, the rsa feature is not supported on the wasm32 target. However, the ring crate supports wasm32 targets…",
+      "published": "2026-10-27T15:31:39+00:00",
+      "topic": "Networking",
+      "evidence": "release",
+      "source": "Rust libp2p"
+    },
+    {
+      "id": "a4a06aa14059234ac8c83081a93566859e768db43450ccae779dc56958729e0d",
+      "title": "Variadic Generics Micro Survey results",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/10/27/variadic-generics-micro-survey-results/",
+      "summary": "A year ago, we launched the Variadic Generics Micro Survey , with the goal of collecting people's use cases for…",
+      "published": "2026-10-27T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Inside Rust"
+    },
+    {
+      "id": "29708ea66286b3bad59895085bac279ed00d24de94ff02335fdc84d0a84bfd9d",
+      "title": "Bend 2.0.39",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.39",
+      "summary": "bend --publish sends only files inside the entry's directory : a ../ climb, a symlink out of it or a…",
+      "published": "2026-10-23T21:40:41+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Bend 2"
+    },
+    {
+      "id": "dd414461bf26955976dfb7581093a682796c52fb2c2e9e7e97def523734e5aba",
+      "title": "MAX 26.7 / Mojo 1.2.0",
+      "url": "https://github.com/modular/modular/releases/tag/max%2Fv26.7.0",
+      "summary": "In MAX 26.7, we've added Muse Glimmer and MiMo-V2.6-Flash, plus video input for Qwen3.5 and Qwen3-VL. The new Decisions API…",
+      "published": "2026-10-22T18:21:28+00:00",
+      "topic": "Languages",
+      "evidence": "release",
+      "source": "Mojo and MAX"
+    },
+    {
+      "id": "81d4143b8560312b60d53cd79107efe63eb23925d713c2d9293c4b5a78ce0497",
+      "title": "mojo/v1.2.0",
+      "url": "https://github.com/modular/modular/releases/tag/mojo%2Fv1.2.0",
+      "summary": "[Release] Pin lockfiles to Mojo 1.2.0, MAX 26.7.0",
+      "published": "2026-10-22T17:37:22+00:00",
+      "topic": "Languages",
+      "evidence": "release",
+      "source": "Mojo and MAX"
+    },
+    {
+      "id": "3e2b22e2757301b97a9fc059e25ae09e1b4280bfbbcde3ca70546499c1d94ca9",
+      "title": "Goose v2026.3",
+      "url": "https://github.com/aardappel/goose/releases/tag/v2026.3",
+      "summary": "Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH;…",
+      "published": "2026-10-21T05:39:11+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Wouter van Oortmerssen’s Goose releases"
+    },
+    {
+      "id": "2f9f070567ee075029e288db75a4a2c8b6ef4cca67c348f92bddbe3be6320918",
+      "title": "Bend 2.0.38",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.38",
+      "summary": "A compiled program's runtime options go between +RTS and -RTS ( #1466 , PR #1530 by viridale). Breaking: ./main --threads…",
+      "published": "2026-10-20T22:16:28+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Bend 2"
+    },
+    {
+      "id": "8ccb865fe845e6896f0fb321ec93e94611875b2d91c27fa5e77676258a538766",
+      "title": "v0.22.1",
+      "url": "https://github.com/tracel-ai/burn/releases/tag/v0.22.1",
+      "summary": "What's Changed fix(fusion): keep an indexed op's output as its block's reference ( #5991 ) @nathanielsimard fix(module): clarify derive field…",
+      "published": "2026-10-20T17:48:47+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Burn"
+    },
+    {
+      "id": "aa0f817840fc736501c2872ca7edcd92a6007eb9a3d0d52c93347976e61f77ae",
+      "title": "Announcing the GPU notification group and Linker Working Area",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/10/20/gpu-target-notification-group/",
+      "summary": "We are announcing two new groups in the compiler team: The GPU target notification group, for helping us to diagnose…",
+      "published": "2026-10-20T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Inside Rust"
+    },
+    {
+      "id": "b750567c37a0b6dcce8c89628ad3e5ccc79163e55ff2680eaf18092e2601e7e0",
+      "title": "libp2p-gossipsub-v0.50.1",
+      "url": "https://github.com/libp2p/rust-libp2p/releases/tag/libp2p-gossipsub-v0.50.1",
+      "summary": "Merge commit from fork",
+      "published": "2026-10-19T17:39:24+00:00",
+      "topic": "Networking",
+      "evidence": "release",
+      "source": "Rust libp2p"
+    },
+    {
+      "id": "4b63e0a857cadf6498fdaa76ac5d91afa6ec58684123ca01ee7da8e92488ecdd",
+      "title": "libp2p-v0.57.1",
+      "url": "https://github.com/libp2p/rust-libp2p/releases/tag/v0.57.1",
+      "summary": "Publish libp2p-peer-store v0.1.0 and include it in libp2p v0.57.1 as a feature",
+      "published": "2026-10-16T08:25:04+00:00",
+      "topic": "Networking",
+      "evidence": "release",
+      "source": "Rust libp2p"
+    },
+    {
+      "id": "741b34b65d4a671d49e88f9f55906c3bc5c66a27c6092d432b00de98b5540e9a",
+      "title": "Goose v2026.2",
+      "url": "https://github.com/aardappel/goose/releases/tag/v2026.2",
+      "summary": "Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH;…",
+      "published": "2026-10-16T02:40:39+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Wouter van Oortmerssen’s Goose releases"
+    },
+    {
+      "id": "7b3fe857c2bd4b4fdc9a255c3a1bfee0c2be62a7fbf5b1ec2d6a8ab609fbba28",
+      "title": "Goose v2026.1",
+      "url": "https://github.com/aardappel/goose/releases/tag/v2026.1",
+      "summary": "Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH;…",
+      "published": "2026-10-14T22:07:58+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Wouter van Oortmerssen’s Goose releases"
+    },
+    {
+      "id": "978e0b356ce2093178c94b1586b8c2a2bb1b6fcdebbf94077da3d07cbf88b57e",
+      "title": "v0.19.0",
+      "url": "https://github.com/asterinas/asterinas/releases/tag/v0.19.0",
+      "summary": "See the v0.19.0 announcement .",
+      "published": "2026-10-14T06:05:17+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Asterinas"
+    },
+    {
+      "id": "493efcbf2e956c739b1109e1d03ee8ba0e680cb250adeb2ef08e2851a2ba3b5a",
+      "title": "v0.11.0",
+      "url": "https://github.com/Rust-GPU/rust-gpu/releases/tag/v0.11.0",
+      "summary": "Toolchain: nightly-2026-08-15 (rustc 1.99.0) 🚨BREAKING🚨️ PR#661 adds support for glam v0.34 and makes it the default glam version PR#660 disallows…",
+      "published": "2026-10-13T14:58:21+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Rust GPU"
+    },
+    {
+      "id": "acf2e0b1afbc39d7e4f85a0b5d30c110d5e63558102c4cf858e46fcec978fca3",
+      "title": "v0.10.1",
+      "url": "https://github.com/Rust-GPU/rust-gpu/releases/tag/v0.10.1",
+      "summary": "Toolchain: nightly-2026-08-15 (rustc 1.99.0) 🚨BREAKING🚨️ PR#661 adds support for glam v0.34 and makes it the default glam version PR#660 disallows…",
+      "published": "2026-10-13T13:30:37+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Rust GPU"
+    },
+    {
+      "id": "e04aefbfa4b24990befaea35788bbc26e6e96e15445476dff790be5749432917",
+      "title": "Bend 2.0.37",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.37",
+      "summary": "A Nat crosses to a JS host as a plain number (PR #1506 by nicolas-abril). Breaking for JS callers: an…",
+      "published": "2026-10-13T10:13:41+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Bend 2"
+    },
+    {
+      "id": "c479352ed6cc07b084fbe33a697107084f97af4fa04752e5b312920c73b9cc56",
+      "title": "1.99.1 pre-release testing",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/10/13/1.99.1-prerelease/",
+      "summary": "The 1.99.1 pre-release is ready for testing. The release is scheduled for October 15. Release notes can be found here.…",
+      "published": "2026-10-13T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Inside Rust"
+    },
+    {
+      "id": "e0d341bf70849584c69c704a4f8b722f93dea34c89b291e82f59c1efa724a9d5",
+      "title": "Bend 2.0.36",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.36",
+      "summary": "HOC's proving agent is now named BendAI : bend login logs in to BendAI at bend-lang.com/bendai and writes its key…",
+      "published": "2026-10-07T04:53:15+00:00",
+      "topic": "Experimental languages",
+      "evidence": "release",
+      "source": "Bend 2"
+    },
+    {
+      "id": "f09a58784ce33dcf1c7aaa6ac5d4362ae440c42036ffc2e1d7f04d1e3346e03f",
+      "title": "v0.22.0",
+      "url": "https://github.com/tracel-ai/burn/releases/tag/v0.22.0",
+      "summary": "Summary Burn 0.22.0 brings five months of improvements to training and inference, along with our biggest API update yet. Over…",
+      "published": "2026-10-06T19:50:01+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Burn"
+    },
+    {
+      "id": "b688048e12443a2d82f592eb9032e33b5c28f59554e413c1b548d865e4538e4b",
+      "title": "v0.22.0-book",
+      "url": "https://github.com/tracel-ai/burn/releases/tag/v0.22.0-book",
+      "summary": "docs: update branch in the book",
+      "published": "2026-10-06T19:32:11+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Burn"
+    },
+    {
+      "id": "3997e40de4b7a093877a7dcf8292c3102220c2cd3ba871c035a05bd9dbb1175d",
+      "title": "v0.10.0",
+      "url": "https://github.com/Rust-GPU/rust-gpu/releases/tag/v0.10.0",
+      "summary": "Toolchain: nightly-2026-07-03 (rustc 1.98.0) Added ⭐ PR#568 add cargo gpu generate to generate a workspace with a rust-gpu setup PR#623…",
+      "published": "2026-10-01T15:51:47+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Rust GPU"
+    },
+    {
+      "id": "e3ef9493a7bb2d1c544cb94ca2d0d6c7cb8ffb79b80419c0b44b5d37fedfad74",
+      "title": "Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications",
+      "url": "https://doi.org/10.1145/3839449",
+      "summary": "This paper presents a mechanized formal semantics for the Linux eBPF instruction set architecture (ISA). We develop a small-step semantics…",
+      "published": "2026-10-01T00:00:00+00:00",
+      "topic": "Research",
+      "evidence": "publication_record",
+      "source": "Proceedings of the ACM on Programming Languages"
+    },
+    {
+      "id": "d7651dc938f8fe1b604b541cc31a8365828f3fd57c72880e0b8b82ee89f908f4",
+      "title": "Programming with Composable Recursive Patterns and Transformations",
+      "url": "https://doi.org/10.1145/3839500",
+      "summary": "Processing data using traditional pattern matching syntax and direct recursive functions is straightforward but becomes awkward in ambiguous (i.e., nondeterministic)…",
+      "published": "2026-10-01T00:00:00+00:00",
+      "topic": "Research",
+      "evidence": "publication_record",
+      "source": "Proceedings of the ACM on Programming Languages"
+    },
+    {
+      "id": "d67e4eab3a7e0a1516b7acce673148291c1af412871e03469c0812928d6276ac",
+      "title": "Compiling WebAssembly Concolic Execution with Staging, Continuations, and Snapshots",
+      "url": "https://doi.org/10.1145/3839498",
+      "summary": "Concolic execution is a variant of symbolic execution that runs a program simultaneously with concrete and symbolic inputs. It records…",
+      "published": "2026-10-01T00:00:00+00:00",
+      "topic": "Research",
+      "evidence": "publication_record",
+      "source": "Proceedings of the ACM on Programming Languages"
+    },
+    {
+      "id": "cda65fc2d5f6e83ca6bf04d1087b10b28d24af5b06ecb5780f23db307a795091",
+      "title": "Modular Type Safety for Traits with Extensible Variants and Deep Pattern Matching",
+      "url": "https://doi.org/10.1145/3839514",
+      "summary": "Traits provide a powerful mechanism for code reuse, as they allow the definition of shared behaviors that can be composed…",
+      "published": "2026-10-01T00:00:00+00:00",
+      "topic": "Research",
+      "evidence": "publication_record",
+      "source": "Proceedings of the ACM on Programming Languages"
+    },
+    {
+      "id": "4b066fbaa5547474a1c8910eac99d0d866dee9a7df6116af5475b2c8d6ab5b06",
+      "title": "Experimental Evaluation Methodology for the Era of No Steady Performance",
+      "url": "https://doi.org/10.1145/3839448",
+      "summary": "Recent studies of virtual machine warm up have pointed out that even small deterministic microbenchmarks executed in tightly controlled circumstances…",
+      "published": "2026-10-01T00:00:00+00:00",
+      "topic": "Research",
+      "evidence": "publication_record",
+      "source": "Proceedings of the ACM on Programming Languages"
+    },
+    {
+      "id": "103b87e542bca99249fae7dc7c99cafa3bcbf52401321f707b8818447b0d7a7f",
+      "title": "LLM-Based Alarm Resolution Guided by Bayesian Program Analysis",
+      "url": "https://doi.org/10.1145/3839536",
+      "summary": "Abstract-interpretation-based static analyzers often report large numbers of alarms due to over-approximation. Although large language models (LLMs) can help filter…",
+      "published": "2026-10-01T00:00:00+00:00",
+      "topic": "Research",
+      "evidence": "publication_record",
+      "source": "Proceedings of the ACM on Programming Languages"
+    },
+    {
+      "id": "9abff57af410bd62d5bcdf7c2d3336a5818412ae125af2b45a61e383f74f4c24",
+      "title": "MAX 26.6 / Mojo 1.1.0",
+      "url": "https://github.com/modular/modular/releases/tag/max%2Fv26.6.0",
+      "summary": "In MAX v26.6, we've added support for audio generation with MiniMax-Music3, which can generate 44.1 kHz stereo music from a…",
+      "published": "2026-09-17T16:14:51+00:00",
+      "topic": "Languages",
+      "evidence": "release",
+      "source": "Mojo and MAX"
+    },
+    {
+      "id": "544c74e8f0fb9e20123964d219470ebe7b9a5d186a1365551ba4ba896f2079bb",
+      "title": "mojo/v1.1.0",
+      "url": "https://github.com/modular/modular/releases/tag/mojo%2Fv1.1.0",
+      "summary": "[Release] Pin lockfiles to Mojo 1.1.0, MAX 26.6.0",
+      "published": "2026-09-17T16:06:35+00:00",
+      "topic": "Languages",
+      "evidence": "release",
+      "source": "Mojo and MAX"
+    },
+    {
+      "id": "7db8d88833a7016c938c423694ba819a1ebb11d746eea87f989fc3a13fe6659f",
+      "title": "kani-0.68.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.68.0",
+      "summary": "Kani Rust verifier release bundle version 0.68.0. What's Changed New Features Add #[kani::loop_decreases] for proving loop termination by @feliperodri in…",
+      "published": "2026-09-16T03:43:14+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "50523d255a374f9d00901120407a3d8dd9e0c08e544d1b7f4a356ed0ed57ba07",
+      "title": "libp2p-v0.57.0",
+      "url": "https://github.com/libp2p/rust-libp2p/releases/tag/v0.57.0",
+      "summary": "See individual changelogs for details.",
+      "published": "2026-09-11T21:36:15+00:00",
+      "topic": "Networking",
+      "evidence": "release",
+      "source": "Rust libp2p"
+    },
+    {
+      "id": "3e31dc15548f1d394874ba453f068f16dedfdce11d218ef2c8cdf10067d63154",
+      "title": "libp2p-gossipsub-v0.50.0",
+      "url": "https://github.com/libp2p/rust-libp2p/releases/tag/libp2p-gossipsub-v0.50.0",
+      "summary": "fix(mdns): only advertise listening addresses matching the interface …",
+      "published": "2026-09-11T14:01:06+00:00",
+      "topic": "Networking",
+      "evidence": "release",
+      "source": "Rust libp2p"
+    },
+    {
+      "id": "9c43b3dabcf741bf40ccf29300be75cf915c443d753dc083e01f9f1b44c0cc3e",
+      "title": "Firecracker v1.17.0",
+      "url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.17.0",
+      "summary": "Added #5891 : Added support for virtio device reset. #5983 : Add two optional metrics fields, set via PUT /metrics…",
+      "published": "2026-09-10T14:19:40+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Firecracker"
+    },
+    {
+      "id": "aa858b9044f135e12bce2482860840a6356f7a0ccfe76c426f7a3e8d32f9d73e",
+      "title": "Firecracker v1.16.2",
+      "url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.16.2",
+      "summary": "Changed #6172 : Gate CLIRD_EL1 override to only happen on host kernels equal or newer than 6.10 release. This aliviates…",
+      "published": "2026-09-10T14:17:52+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Firecracker"
+    },
+    {
+      "id": "bac7d45f8ea188bde1fb216412a164f5d3942ff3dc9a4c039203f08a38d659e2",
+      "title": "v0.18.1",
+      "url": "https://github.com/asterinas/asterinas/releases/tag/v0.18.1",
+      "summary": "TODO: Write the release notes for version v0.18.1",
+      "published": "2026-08-18T15:10:29+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Asterinas"
+    },
+    {
+      "id": "a61c3e373554d099250e3f0a1404f8e9d1a414b5bcd2c18023c54f55525e73a0",
+      "title": "libp2p-identity-v0.3.0: chore: upgrade all deps to rand 0.10 ecosystem (#6559)",
+      "url": "https://github.com/libp2p/rust-libp2p/releases/tag/libp2p-identity-v0.3.0",
+      "summary": "Bump workspace rand to 0.10 Bump identity deps: k256 0.14, p256 0.14, ed25519-dalek 3, hkdf 0.13, sha2 0.11, sec1 0.8…",
+      "published": "2026-07-28T19:47:30+00:00",
+      "topic": "Networking",
+      "evidence": "release",
+      "source": "Rust libp2p"
+    },
+    {
+      "id": "aa13e002e8d314fa83ebebe317db79eda0dc0ba9762356c7b3eb6ce0164ac245",
+      "title": "Firecracker v1.16.1",
+      "url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.16.1",
+      "summary": "Fixed #5959 : Reverted the use of O_NOFOLLOW for the jailer's cgroup and network namespace file operations, so symlinks are…",
+      "published": "2026-07-02T15:03:04+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Firecracker"
+    },
+    {
+      "id": "187ee554a02e14b9c9b30d183749c7d4200b8e2bf59163b760df7999e0979ca3",
+      "title": "Docker REPL fixes",
+      "url": "https://github.com/alexzhang13/rlm/releases/tag/v0.1.3",
+      "summary": "What's Changed Add docker changes to support persistence + parallel sub-calling by @alexzhang13 in #171 Full Changelog : v0.1.2...v0.1.3",
+      "published": "2026-06-26T01:03:02+00:00",
+      "topic": "Experimental AI",
+      "evidence": "release",
+      "source": "Alex Zhang’s Recursive Language Models"
+    },
+    {
+      "id": "d096d1c5b77939e175137ae942b46a6c50aafaf6740f988cb3a803bd23507e71",
+      "title": "Firecracker v1.16.0",
+      "url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.16.0",
+      "summary": "Added #5786 : Added developer preview support for hotplugging and hot-unplugging PCI virtio devices (block, pmem, net) on a running…",
+      "published": "2026-06-04T15:09:21+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Firecracker"
+    },
+    {
+      "id": "86e2f23ae52c7ea3381afcc3c3e848e71b07b3e6b4d8f5e0269f57fedfc9ef02",
+      "title": "v0.18.0",
+      "url": "https://github.com/asterinas/asterinas/releases/tag/v0.18.0",
+      "summary": "See the 0.18.0 announcement .",
+      "published": "2026-06-04T14:45:25+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Asterinas"
+    },
+    {
+      "id": "e59b7fd3f054448673ad1decfce7c8e105aaea8486029b8ed96b87115c8738ff",
+      "title": "v0.17.1",
+      "url": "https://github.com/asterinas/asterinas/releases/tag/v0.17.1",
+      "summary": "No content.",
+      "published": "2026-06-04T11:42:01+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Asterinas"
+    },
+    {
+      "id": "9649134530a7152b75941b7d3ea2c248bd94e048830ee1c648b5c044938e0d2c",
+      "title": "v0.17.2",
+      "url": "https://github.com/asterinas/asterinas/releases/tag/v0.17.2",
+      "summary": "No content.",
+      "published": "2026-06-04T11:41:23+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Asterinas"
+    },
+    {
+      "id": "3dc1a18edfec54d8735b0ce9376814f12bf9d6518be750381242642dd43c74fd",
+      "title": "Change final answer function, add iPython support",
+      "url": "https://github.com/alexzhang13/rlm/releases/tag/v0.1.2",
+      "summary": "What's Changed Add simple compaction capabilities, preliminary by @alexzhang13 in #110 feat: add depth>1 recursive subcalls with limits and cost…",
+      "published": "2026-05-28T15:07:16+00:00",
+      "topic": "Experimental AI",
+      "evidence": "release",
+      "source": "Alex Zhang’s Recursive Language Models"
+    },
+    {
+      "id": "f2367936bf7d271f52eccc606281b4291f4d9f7165857a0b33dccf829be0b4b5",
+      "title": "v0.10.0-alpha.1",
+      "url": "https://github.com/Rust-GPU/rust-gpu/releases/tag/v0.10.0-alpha.1",
+      "summary": "Toolchain: nightly-2026-04-11 (rustc 1.96.0) Added ⭐ PR#493 add spirv-unknown-naga-wgsl target to transpile to wgsl with naga 29 PR#271 added new…",
+      "published": "2026-04-17T14:13:20+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Rust GPU"
+    },
+    {
+      "id": "37e9cc4f5cb7963bae714989d20084da6e51c2f691ce51952487491c8c93ae2c",
+      "title": "Merge pull request #342 from kaizen-38/feat/bug-fix",
+      "url": "https://github.com/karpathy/autoresearch/commit/228791fb499afffb54b46200aca536f79142f117",
+      "summary": "Merge pull request #342 from kaizen-38/feat/bug-fix fix(analysis): define best_bpb before y-axis scaling",
+      "published": "2026-03-26T00:07:37+00:00",
+      "topic": "Experimental AI",
+      "evidence": "upstream_activity",
+      "source": "Andrej Karpathy’s autoresearch"
+    },
+    {
+      "id": "7ef86b95e807f67cde90977ddc0d8782a8f3275655c58989243add536b251b73",
+      "title": "Enhance README with more project context and links",
+      "url": "https://github.com/karpathy/autoresearch/commit/e6d79c123441a53d91bb8df7adf4db45cf120bf1",
+      "summary": "Enhance README with more project context and links Added additional context and references to the README.",
+      "published": "2026-03-21T02:13:39+00:00",
+      "topic": "Experimental AI",
+      "evidence": "upstream_activity",
+      "source": "Andrej Karpathy’s autoresearch"
+    },
+    {
+      "id": "ed3b97137152b13265885af5d6e132a6f5fbf79414037ec47fc958c21d1d49d4",
+      "title": "fix(analysis): define best_bpb before y-axis scaling",
+      "url": "https://github.com/karpathy/autoresearch/commit/f32ab047a298737d459ac9ded1bc2fc399505159",
+      "summary": "fix(analysis): define best_bpb before y-axis scaling",
+      "published": "2026-03-19T16:43:33+00:00",
+      "topic": "Experimental AI",
+      "evidence": "upstream_activity",
+      "source": "Andrej Karpathy’s autoresearch"
+    },
+    {
+      "id": "57a2698ae9fc694bd9941cdccc89cc98d363df48712c6e2586e3f6d5edef9bd7",
+      "title": "Merge pull request #301 from indianspeedster/master",
+      "url": "https://github.com/karpathy/autoresearch/commit/32a1460f626e28479d427c033ee485bf5f86875a",
+      "summary": "Merge pull request #301 from indianspeedster/master add AMD ROCm fork to notable forks section",
+      "published": "2026-03-16T18:43:26+00:00",
+      "topic": "Experimental AI",
+      "evidence": "upstream_activity",
+      "source": "Andrej Karpathy’s autoresearch"
+    },
+    {
+      "id": "05e6902cd52c224d9f903ffd56e3860e24d4e1a469f09c8edba6d6827f836471",
+      "title": "add AMD ROCm fork to notable forks section",
+      "url": "https://github.com/karpathy/autoresearch/commit/513fe6fceef9b37b6c24c8dc0f1050dee451c1ff",
+      "summary": "add AMD ROCm fork to notable forks section",
+      "published": "2026-03-16T18:28:48+00:00",
+      "topic": "Experimental AI",
+      "evidence": "upstream_activity",
+      "source": "Andrej Karpathy’s autoresearch"
+    },
+    {
+      "id": "71f7abe03535f552f646d15c5e4506b4b6b16f3f3f4bf87f2e41060ba2ad5a40",
+      "title": "Guard against infinite loop when no training shards exist, fix README…",
+      "url": "https://github.com/karpathy/autoresearch/commit/c2450add72cc80317be1fe8111974b892da10944",
+      "summary": "Guard against infinite loop when no training shards exist, fix README typo",
+      "published": "2026-03-11T05:32:17+00:00",
+      "topic": "Experimental AI",
+      "evidence": "upstream_activity",
+      "source": "Andrej Karpathy’s autoresearch"
+    },
+    {
+      "id": "4af19551dbc88e668989f93e829d09bbd57fffe881f43310e51fed0784318838",
+      "title": "Depth > 1 support, compaction with offloaded history",
+      "url": "https://github.com/alexzhang13/rlm/releases/tag/v0.1.1a",
+      "summary": "What's Changed Add simple compaction capabilities, preliminary in #110 feat: add depth>1 recursive subcalls with limits and cost tracking in…",
+      "published": "2026-02-18T21:08:11+00:00",
+      "topic": "Experimental AI",
+      "evidence": "release",
+      "source": "Alex Zhang’s Recursive Language Models"
+    },
+    {
+      "id": "776944b7d021404f5bb3add80a557b548d9b0a539b772a7933d36f5aa2c358c2",
+      "title": "Added custom tools and small QoL changes.",
+      "url": "https://github.com/alexzhang13/rlm/releases/tag/v0.1.1",
+      "summary": "What's Changed Add custom tool call passing in #106 Add timeouts per client by in #108 Ensure tool calls and…",
+      "published": "2026-02-17T03:51:06+00:00",
+      "topic": "Experimental AI",
+      "evidence": "release",
+      "source": "Alex Zhang’s Recursive Language Models"
+    },
+    {
+      "id": "d914e4b2b1241e7601d990c6131a9abd42dda8c54a0ae4cbd0d6d669bb2b9982",
+      "title": "v0.1.0",
+      "url": "https://github.com/alexzhang13/rlm/releases/tag/v0.1.0",
+      "summary": "Initial release on PyPi for RLMs",
+      "published": "2026-02-07T22:18:52+00:00",
+      "topic": "Experimental AI",
+      "evidence": "release",
+      "source": "Alex Zhang’s Recursive Language Models"
+    },
+    {
+      "id": "068e206bee6016de5cadd54d0cd615fe5808866c72e7bc337aee5ec0d2384a61",
+      "title": "kani-0.67.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.67.0",
+      "summary": "Kani Rust verifier release bundle version 0.67.0. What's Changed Gracefully fail when compiling structs with too large array by @tautschnig…",
+      "published": "2026-01-16T17:06:21+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "67539a5f90909ec06f436a81c5ffcb8e9f7a35d9383dad1e7b4347decb069e0d",
+      "title": "Version 0.17.0",
+      "url": "https://github.com/asterinas/asterinas/releases/tag/v0.17.0",
+      "summary": "See the 0.17.0 announcement .",
+      "published": "2025-12-26T02:11:17+00:00",
+      "topic": "Systems",
+      "evidence": "release",
+      "source": "Asterinas"
+    },
+    {
+      "id": "413e1079fe2bfeaa897634b51c1e15fb2ea53931cd933cd820fc8a4911eb8ff6",
+      "title": "kani-0.66.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.66.0",
+      "summary": "Kani Rust verifier release bundle version 0.66.0. Breaking Changes Fail if stub verified doesn't have a contract harness by @carolynzech…",
+      "published": "2025-11-06T09:40:03+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "fd6357328a901ba872287ecd51d385e99f2ad2e35ed00d40c8f571ce4b78491a",
+      "title": "kani-0.65.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.65.0",
+      "summary": "[0.65.0] Breaking Changes Removed unstable list feature and default memory checks by @carolynzech in #4258 Major Changes Added support for…",
+      "published": "2025-08-07T21:07:04+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "c2717b0b0797e3474b5323d1b77bd123a15059859bc24dc4bb2ab389b4422163",
+      "title": "kani-0.64.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.64.0",
+      "summary": "[0.64.0] Major Changes Add support for loop modifies in loop contracts by @thanhnguyen-aws in #4174 Autoharness: Derive Arbitrary for structs…",
+      "published": "2025-07-03T20:47:10+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "bfa249752e9ccc807cd86488ecb48ad57e686684ece7d214cc05cfb7818c1693",
+      "title": "kani-0.63.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.63.0",
+      "summary": "Kani Rust verifier release bundle version 0.63.0. Breaking Changes Finish deprecating --enable-unstable , --restrict-vtable , and --write-json-symtab by @carolynzech in…",
+      "published": "2025-06-10T18:17:15+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "8a837adcba123d14dde8db5ced07a6bc6c2d83c0fcaf2526f5503dae468058b2",
+      "title": "v0.9.0",
+      "url": "https://github.com/Rust-GPU/rust-gpu/releases/tag/v0.9.0",
+      "summary": "Bump version to 0.9.0 .",
+      "published": "2023-07-25T09:52:29+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Rust GPU"
+    },
+    {
+      "id": "cde679c8aaf9726ec95eaffb3f2f6c5a7fc8955a0fc011a1e4481226c3a53491",
+      "title": "v0.8.0",
+      "url": "https://github.com/Rust-GPU/rust-gpu/releases/tag/v0.8.0",
+      "summary": "Bump version to 0.8.0 .",
+      "published": "2023-06-02T15:55:33+00:00",
+      "topic": "GPU and inference",
+      "evidence": "release",
+      "source": "Rust GPU"
+    }
+  ]
+}
