@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <title>Daily Research</title>
+  <meta name="description" content="A daily feed of experimental AI, programming languages, systems tools, and research.">
+  <link rel="alternate" type="application/rss+xml" title="Daily Research RSS" href="https://bayfitt.github.io/research-feeds/feed.xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#feed">Skip to the feed</a>
+  <main class="page">
+    <header class="edition">
+      <div>
+        <h1><span class="brand-fruit" aria-hidden="true">🥝</span> Daily Research</h1>
+        <p class="intro">Experimental languages, unconventional AI research, and systems tools.</p>
+      </div>
+      <a class="rss-link" href="https://bayfitt.github.io/research-feeds/feed.xml" type="application/rss+xml"><span aria-hidden="true">🍊</span> RSS feed</a>
+    </header>
+
+    <p class="freshness" id="freshness" aria-live="polite">Loading the latest edition…</p>
+
+    <section class="feed" id="feed" aria-label="Research feed">
+      <form class="filters" id="filters" role="search">
+        <div>
+          <label for="query">Search the feed</label>
+          <input id="query" name="q" type="search" placeholder="Goose, Mojo, Rust…" autocomplete="off">
+        </div>
+        <div>
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option value="all">All topics</option>
+            <option value="languages">🍐 Languages</option>
+            <option value="ai">🍓 AI and research</option>
+            <option value="verification">🍋 Verification</option>
+            <option value="systems">🫐 Systems and tools</option>
+          </select>
+        </div>
+      </form>
+
+      <p class="result-count" id="result-count" role="status"></p>
+      <ol id="stories" class="stories"></ol>
+      <p id="empty" hidden></p>
+      <button class="more" id="more" type="button" hidden>Show more</button>
+      <noscript><p>Open the RSS feed to read the current edition.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
