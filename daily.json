@@ -1,9 +1,189 @@
 {
   "schema": 1,
-  "edition_at": "2026-12-18T12:05:29+00:00",
-  "checked_at": "2026-12-18T12:02:01+00:00",
+  "edition_at": "2026-12-19T12:05:09+00:00",
+  "checked_at": "2026-12-19T11:03:01+00:00",
   "source_count": 27,
   "items": [
+    {
+      "id": "de331b82f552a673e5577a59c4f9925cafc63c69c8c574f43228937cabc7cd2d",
+      "title": "NanoRSS v0.2.9",
+      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.9",
+      "summary": "English Fixed Logs: the server no longer floods its log with WARN html5ever::tree_builder: foster parenting not implemented , one line…",
+      "published": "2026-12-19T08:56:22+00:00",
+      "topic": "Tools",
+      "evidence": "release",
+      "source": "NanoRSS releases"
+    },
+    {
+      "id": "f8d2a6caaa1b420261785f9c9578307b522f28dc7c5f0102366f4f436f9c9bf1",
+      "title": "justrach/firelang",
+      "url": "https://github.com/justrach/firelang",
+      "summary": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets…",
+      "published": "2026-12-19T05:00:09+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
+      "title": "HerringtonDarkholme/hd-lang",
+      "url": "https://github.com/HerringtonDarkholme/hd-lang",
+      "summary": "Rustic Effects on Pythonic Goland",
+      "published": "2026-12-19T04:52:17+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "d12d66887d8dca2c1813c5db919ca227b06f974c3f005832b17e485e3547d852",
+      "title": "isaactoslow1313/when-do-rules",
+      "url": "https://github.com/isaactoslow1313/when-do-rules",
+      "summary": "Best Open WHEN/DO Rule Engine for Web micro:bit Roblox 2026",
+      "published": "2026-12-19T04:48:28+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "73870843cbd6bc5be4c76d0f07422284bb9deae1f139b42b48be38a0b33adb7c",
+      "title": "vx-lang/Vx",
+      "url": "https://github.com/vx-lang/Vx",
+      "summary": "Vx: one language, every chip.",
+      "published": "2026-12-19T04:39:54+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "5623420651c0d9553861b6542d8d3fcd92ce56950d3da7d82dd7dc9ce688740b",
+      "title": "iyilang/iyi",
+      "url": "https://github.com/iyilang/iyi",
+      "summary": "A friendly, fast programming language for people and their agents.",
+      "published": "2026-12-19T04:39:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "3e6d28d4fd720e03b8f4afe33c56773bb8e2b53e8b376f0d8e3a48524deae339",
+      "title": "nightly-2026.12.19-ab0f217",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.19-ab0f217",
+      "summary": "What's Changed Update Charon by @N1ark in #1651 Full Changelog : nightly-2026.12.12-b89ab1e...nightly-2026.12.19-ab0f217",
+      "published": "2026-12-19T04:38:44+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "7b7807c08b28f5250505da48459a246481e46a32573c9bd2e22bd21532607299",
+      "title": "ellipog/calx",
+      "url": "https://github.com/ellipog/calx",
+      "summary": "A general-purpose compiled language: memory-safe without a GC, strict by default, deterministic math, parallel loops checked while it compiles, and…",
+      "published": "2026-12-19T02:55:33+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "f688e8c23950945e5549ad292b6bebc8b7eb39b3e87b0d8596fe04792e0e0a1d",
+      "title": "v4.38.0-rc2",
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2",
+      "summary": "[Backport releases/v4.38.0] perf: run `ControlInfo` handlers in the c… …ached inference monad ( #17275 ) Backport of #17271 to `releases/v4.38.0`.…",
+      "published": "2026-12-19T02:07:11+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Lean 4"
+    },
+    {
+      "id": "575b34b964b858ad6a7082c3944c7a22bd91eceebf60971632323ad89ec4b0d3",
+      "title": "Rolling Release 0.2026.12.18.ea8c0d6",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.18.ea8c0d6",
+      "summary": "Rolling release from Continuous Integration",
+      "published": "2026-12-18T22:00:07+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "2c46f430c986048e35438537ac04c3dc578b5a6a891027965b6ffaa173a1c75c",
+      "title": "ehsanmok/flare",
+      "url": "https://github.com/ehsanmok/flare",
+      "summary": "Full Networking Stack for Mojo🔥",
+      "published": "2026-12-18T21:02:01+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "72db8d129aab207556826b252e05be8e849a63983e0349635f4c83f7219e81de",
+      "title": "ehsanmok/json",
+      "url": "https://github.com/ehsanmok/json",
+      "summary": "High-performance JSON library for Mojo🔥 with GPU acceleration",
+      "published": "2026-12-18T20:56:43+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "5289ece8597c4ee2482e60c3359002dc9685d0d3bcdf18bf2a3c66bc239508a5",
+      "title": "modular/modular-community",
+      "url": "https://github.com/modular/modular-community",
+      "summary": "A repo to hold community-submitted rattler-build recipes, to make community packages available via the modular-community prefix.dev channel",
+      "published": "2026-12-18T20:54:09+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "75c12c28c43c05742fc8313bb6673ec62a0a8559a066a045db3696ac5bad46fc",
+      "title": "forfudan/decimo",
+      "url": "https://github.com/forfudan/decimo",
+      "summary": "An arbitrary-precision integer, decimal, binary floating-point, and rational library for Mojo, written in pure Mojo, with a 128-bit fixed-point decimal…",
+      "published": "2026-12-18T18:18:58+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "60a9b8e710a4f7ec39e61ba496563487939749116333bd5fb6e1f4201431b32b",
+      "title": "release/rolling/0.2026.12.18.a438271",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.18.a438271",
+      "summary": "release release/rolling/0.2026.12.18.a438271",
+      "published": "2026-12-18T17:28:58+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "ea073de922b8d8f2072b99be6334f96eea1a3ff47443bc830a250da961614c74",
+      "title": "Mojo-Numerics-and-Algorithms-group/NuMojo",
+      "url": "https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo",
+      "summary": "NuMojo is a library for numerical computing in Mojo 🔥 similar to numpy in Python.",
+      "published": "2026-12-18T16:13:23+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "f54d2643fb08ba6b598e27837f4b1d588f109ddd1c870a4119d06c9572c42df5",
+      "title": "mojoto/morrow.mojo",
+      "url": "https://github.com/mojoto/morrow.mojo",
+      "summary": "Human-friendly date & time for Mojo 🔥",
+      "published": "2026-12-18T13:36:03+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "fd1ac2b387e0c9b5257417ebe8a700d17497020ce100d2b5918b4f1d219cbe83",
+      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121809, MAX 27.1.0.dev20…",
+      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/212cbc745f93eafbc4a3b25b0ce9679200d5deca",
+      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121809, MAX 27.1.0.dev2026121809",
+      "published": "2026-12-18T11:46:36+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Mojo GPU Puzzles"
+    },
     {
       "id": "ae4a190d20b93f0fdf948ab49b2ded919aef7f638ca32f615879f063e4011c6c",
       "title": "1.0.10",
@@ -16,10 +196,10 @@
     },
     {
       "id": "fb4f9e8d7fa6fde80eec8d3e0d024c9e585073178e59555d12df348405ec21ab",
-      "title": "Rolling Release 0.2026.12.18.da30390",
+      "title": "release/rolling/0.2026.12.18.da30390",
       "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.18.da30390",
-      "summary": "Rolling release from Continuous Integration",
-      "published": "2026-12-18T10:02:59+00:00",
+      "summary": "release release/rolling/0.2026.12.18.da30390",
+      "published": "2026-12-18T10:02:57+00:00",
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
@@ -145,16 +325,6 @@
       "source": "arXiv experimental AI and agents"
     },
     {
-      "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
-      "title": "HerringtonDarkholme/hd-lang",
-      "url": "https://github.com/HerringtonDarkholme/hd-lang",
-      "summary": "Rustic Effects on Pythonic Goland",
-      "published": "2026-12-18T04:36:35+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
       "id": "772a9708fbc9c3457e23cf563ec81254ab7793867d02d35e9ccc97cb4eb652e9",
       "title": "nightly-2026.12.18-ab0f217",
       "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.18-ab0f217",
@@ -163,86 +333,6 @@
       "topic": "Verification",
       "evidence": "release",
       "source": "Aeneas Rust verification"
-    },
-    {
-      "id": "b5c542f9ead215b04ad743193be2d37db4b1656dab750755332e8483c3fa2e90",
-      "title": "dawnlang-org/dawn-lang",
-      "url": "https://github.com/dawnlang-org/dawn-lang",
-      "summary": "Self-hosted functional language with explicit effects. Compiles to JVM bytecode, C, and NVIDIA GPU kernels via cuTile.",
-      "published": "2026-12-18T04:18:14+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "73870843cbd6bc5be4c76d0f07422284bb9deae1f139b42b48be38a0b33adb7c",
-      "title": "vx-lang/Vx",
-      "url": "https://github.com/vx-lang/Vx",
-      "summary": "Vx: one language, every chip.",
-      "published": "2026-12-18T04:07:28+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "f8d2a6caaa1b420261785f9c9578307b522f28dc7c5f0102366f4f436f9c9bf1",
-      "title": "justrach/firelang",
-      "url": "https://github.com/justrach/firelang",
-      "summary": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets…",
-      "published": "2026-12-18T03:56:02+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "2c46f430c986048e35438537ac04c3dc578b5a6a891027965b6ffaa173a1c75c",
-      "title": "ehsanmok/flare",
-      "url": "https://github.com/ehsanmok/flare",
-      "summary": "Full Networking Stack for Mojo🔥",
-      "published": "2026-12-18T02:48:27+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "fd0c653463b6536c22b0102bc4c810892e5b8866e32311e66c2c29b689af4ca1",
-      "title": "gonsolo/Gonzales",
-      "url": "https://github.com/gonsolo/Gonzales",
-      "summary": "Rendering Disney's Moana in Mojo",
-      "published": "2026-12-18T02:08:01+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "ea073de922b8d8f2072b99be6334f96eea1a3ff47443bc830a250da961614c74",
-      "title": "Mojo-Numerics-and-Algorithms-group/NuMojo",
-      "url": "https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo",
-      "summary": "NuMojo is a library for numerical computing in Mojo 🔥 similar to numpy in Python.",
-      "published": "2026-12-18T01:56:07+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "5623420651c0d9553861b6542d8d3fcd92ce56950d3da7d82dd7dc9ce688740b",
-      "title": "iyilang/iyi",
-      "url": "https://github.com/iyilang/iyi",
-      "summary": "A friendly, fast programming language for people and their agents.",
-      "published": "2026-12-18T01:46:15+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "d12d66887d8dca2c1813c5db919ca227b06f974c3f005832b17e485e3547d852",
-      "title": "isaactoslow1313/when-do-rules",
-      "url": "https://github.com/isaactoslow1313/when-do-rules",
-      "summary": "Best Open WHEN/DO Rule Engine for Web micro:bit Roblox 2026",
-      "published": "2026-12-18T01:20:02+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
     },
     {
       "id": "264ea994270e6f4a2eb4eee5e021b3ffe26ce6bf596012c84ada0e9100261b09",
@@ -295,6 +385,26 @@
       "source": "Goose compiler development"
     },
     {
+      "id": "95bdc06d3389c0d718cb287ab5194f73ed5a772f2588691b3141cee6214ea33e",
+      "title": "Modular: ai& Signs Letter of Intent to Join Alliance Program Led by Modular to Accelerate Heterogeneous AI Compute",
+      "url": "https://www.modular.com/blog/ai-signs-letter-of-intent-to-join-alliance-program-led-by-modular-to-accelerate-heterogeneous-ai-compute",
+      "summary": "ai& Signs Letter of Intent to Join Alliance Program Led by Modular to Accelerate Heterogeneous AI Compute",
+      "published": "2026-12-18T00:00:00+00:00",
+      "topic": "Experimental languages",
+      "evidence": "official",
+      "source": "Modular’s Mojo and MAX engineering blog"
+    },
+    {
+      "id": "0e4dbbaaeb716f41046af368adb2189d8a0ebcf1e9aadd8428f6a40d66541900",
+      "title": "crates.io: API changes for crate versions",
+      "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "summary": "TL;DR On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET…",
+      "published": "2026-12-18T00:00:00+00:00",
+      "topic": "Languages",
+      "evidence": "official",
+      "source": "Rust Blog"
+    },
+    {
       "id": "70c832e5f34b4e702d2a30e642d50325b6dcad9d709d7408ccc72f5cc7439448",
       "title": "Track generated-C dependencies in Make and Ninja (#573)",
       "url": "https://github.com/aardappel/goose/commit/cb86df3790c4eaf88984d248ffa3cfefec3b559e",
@@ -303,36 +413,6 @@
       "topic": "Experimental languages",
       "evidence": "upstream_activity",
       "source": "Goose compiler development"
-    },
-    {
-      "id": "5289ece8597c4ee2482e60c3359002dc9685d0d3bcdf18bf2a3c66bc239508a5",
-      "title": "modular/modular-community",
-      "url": "https://github.com/modular/modular-community",
-      "summary": "A repo to hold community-submitted rattler-build recipes, to make community packages available via the modular-community prefix.dev channel",
-      "published": "2026-12-17T23:33:40+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "72db8d129aab207556826b252e05be8e849a63983e0349635f4c83f7219e81de",
-      "title": "ehsanmok/json",
-      "url": "https://github.com/ehsanmok/json",
-      "summary": "High-performance JSON library for Mojo🔥 with GPU acceleration",
-      "published": "2026-12-17T22:03:26+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "75c12c28c43c05742fc8313bb6673ec62a0a8559a066a045db3696ac5bad46fc",
-      "title": "forfudan/decimo",
-      "url": "https://github.com/forfudan/decimo",
-      "summary": "An arbitrary-precision integer, decimal, binary floating-point, and rational library for Mojo, written in pure Mojo, with a 128-bit fixed-point decimal…",
-      "published": "2026-12-17T21:45:48+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
     },
     {
       "id": "7aef09a060ab12b907335955ed000468eafc62be08706e9c92d9676c0dcc95cb",
@@ -485,16 +565,6 @@
       "source": "Mojo GPU Puzzles"
     },
     {
-      "id": "3f68ef0f19c1b15f3a78824411815fdfe69840dc7a49c44549609e5769f523d7",
-      "title": "release/rolling/0.2026.12.16.6e62e81",
-      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.16.6e62e81",
-      "summary": "release release/rolling/0.2026.12.16.6e62e81",
-      "published": "2026-12-16T11:50:35+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Verus"
-    },
-    {
       "id": "9bcb895a5205f1d085b90de0a4e1b69a54e12f0620e9cfc2f4d52133eb9bb43b",
       "title": "1.0.10-rc1",
       "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.10-rc1",
@@ -513,16 +583,6 @@
       "topic": "Verification",
       "evidence": "release",
       "source": "Aeneas Rust verification"
-    },
-    {
-      "id": "495a3e1a73ad71585a2cd87b2482dfc07e694617123e1c9be0b2e71b59e4a698",
-      "title": "release/rolling/0.2026.12.15.b7f05e1",
-      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.15.b7f05e1",
-      "summary": "release release/rolling/0.2026.12.15.b7f05e1",
-      "published": "2026-12-15T19:58:31+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Verus"
     },
     {
       "id": "477dec1df58746fdb6d6ad35caed78c8df573370ae81dbb391f4df6773e4f313",
@@ -585,16 +645,6 @@
       "source": "Modular’s Mojo and MAX engineering blog"
     },
     {
-      "id": "de6646ec3d6bdda7994a19ffa6927055bf2f6e19fbe6c6c85b59366d572aff93",
-      "title": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121417, MAX 27.1.0.dev20…",
-      "url": "https://github.com/modular/mojo-gpu-puzzles/commit/551b123864da469ca9f80bca40b4a128862728c6",
-      "summary": "[Release] Pin lockfiles to Mojo 1.4.0.dev2026121417, MAX 27.1.0.dev2026121417",
-      "published": "2026-12-14T19:22:39+00:00",
-      "topic": "Experimental languages",
-      "evidence": "upstream_activity",
-      "source": "Mojo GPU Puzzles"
-    },
-    {
       "id": "c814485db0743dcdf90e0e9f189d84ad50337b1dbdbd617be5378c856925a377",
       "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
       "url": "https://sakana.ai/sakana-code-release/",
@@ -643,16 +693,6 @@
       "topic": "Experimental languages",
       "evidence": "official",
       "source": "Modular’s Mojo and MAX engineering blog"
-    },
-    {
-      "id": "3643d71410e2ff8f3ce79bd19062a4895fe36bc01071da9d38b682f709eeb798",
-      "title": "nightly-2026.12.13-b89ab1e",
-      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.13-b89ab1e",
-      "summary": "What's Changed Update Charon by @N1ark in #1626 Full Changelog : nightly-2026.12.08-0a8562f...nightly-2026.12.13-b89ab1e",
-      "published": "2026-12-13T04:40:05+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Aeneas Rust verification"
     },
     {
       "id": "5301c69d982e2711da1a421ea7bfe4d838d6ea081b20f772b18896a941f46703",
@@ -760,16 +800,6 @@
       "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.4",
       "summary": "English Performance Skip re-sanitising unchanged entries during feed updates via a raw-input source_hash column (migration 0007 ), cutting repeat sanitiser…",
       "published": "2026-12-05T06:23:20+00:00",
-      "topic": "Tools",
-      "evidence": "release",
-      "source": "NanoRSS releases"
-    },
-    {
-      "id": "4ff6076cceffaf6d6cd6793727446043eb280b49e4e845b9c493a8c1ab8dde66",
-      "title": "NanoRSS v0.2.3",
-      "url": "https://github.com/DejavuMoe/NanoRSS/releases/tag/v0.2.3",
-      "summary": "English Performance Much lower peak memory. In a new load test that mimics a day of use (120 feeds on…",
-      "published": "2026-12-04T20:40:45+00:00",
       "topic": "Tools",
       "evidence": "release",
       "source": "NanoRSS releases"
@@ -885,16 +915,6 @@
       "source": "Lean 4"
     },
     {
-      "id": "2ecf1d627ed9979d8cbc4700d924111f3b5d19c16169a75f04ce763da716f9e1",
-      "title": "v4.36.0",
-      "url": "https://github.com/leanprover/lean4/releases/tag/v4.36.0",
-      "summary": "This is the v4.36.0 release of Lean. View the release notes for more information.",
-      "published": "2026-11-16T16:38:45+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Lean 4"
-    },
-    {
       "id": "d1e49eedb9dee1540a6e047f2c51630c2845679ae3909a93bf2ecddcf9701543",
       "title": "Enabling the parallel frontend on nightly",
       "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
@@ -903,16 +923,6 @@
       "topic": "Languages",
       "evidence": "official",
       "source": "Rust Blog"
-    },
-    {
-      "id": "1c7ee8dcc1394d5b9730f2aeed15e7bb4132df8b69c4ff4f03f14d459da8ea80",
-      "title": "Modular: Modular at LLVM Developers' Meeting 2026",
-      "url": "https://www.modular.com/blog/modular-llvm-dev-meeting-2026",
-      "summary": "Modular at LLVM Developers' Meeting 2026",
-      "published": "2026-11-16T00:00:00+00:00",
-      "topic": "Experimental languages",
-      "evidence": "official",
-      "source": "Modular’s Mojo and MAX engineering blog"
     },
     {
       "id": "9ab435bfd5da65a2c67a83e19c6dc0ddd5ca801a12d4354d2ca4dab6238057c4",
@@ -973,16 +983,6 @@
       "topic": "Experimental languages",
       "evidence": "release",
       "source": "Bend 2"
-    },
-    {
-      "id": "0bdc55c8bbdd99ad03a6ffc232a9b9f2be7418a489c059010094c84d00cc41a0",
-      "title": "Announcing rustup 1.29.3",
-      "url": "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
-      "summary": "The rustup team has published a new point release of rustup, 1.29.3. Rustup is the recommended tool to install Rust…",
-      "published": "2026-11-03T00:00:00+00:00",
-      "topic": "Languages",
-      "evidence": "official",
-      "source": "Rust Blog"
     },
     {
       "id": "69ca5015dab68900d000c699c2e24b5007bf88850f955e92a7d36c56a80871b4",
