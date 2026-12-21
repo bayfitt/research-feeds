@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "edition_at": "2026-12-20T12:05:00+00:00",
-  "checked_at": "2026-12-20T12:00:44+00:00",
+  "edition_at": "2026-12-21T12:05:09+00:00",
+  "checked_at": "2026-12-21T10:03:12+00:00",
   "source_count": 27,
   "items": [
     {
-      "id": "b30197bc4844e1d12a79831c1427180a73590a80c74a1fb9694aa13b54469c0b",
-      "title": "MoSafi2/BlazeSeq",
-      "url": "https://github.com/MoSafi2/BlazeSeq",
-      "summary": "High-Performance FASTQ Parsing for Mojo — Zero-Copy to GPU",
-      "published": "2026-12-20T05:50:12+00:00",
-      "topic": "Languages",
+      "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
+      "title": "HerringtonDarkholme/hd-lang",
+      "url": "https://github.com/HerringtonDarkholme/hd-lang",
+      "summary": "Rustic Effects on Pythonic Goland",
+      "published": "2026-12-21T08:01:39+00:00",
+      "topic": "Experimental languages",
       "evidence": "discovery",
-      "source": "Active Mojo repositories"
+      "source": "Recent experimental language implementations"
     },
     {
       "id": "73870843cbd6bc5be4c76d0f07422284bb9deae1f139b42b48be38a0b33adb7c",
       "title": "vx-lang/Vx",
       "url": "https://github.com/vx-lang/Vx",
       "summary": "Vx: one language, every chip.",
-      "published": "2026-12-20T05:42:43+00:00",
+      "published": "2026-12-21T07:52:44+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
@@ -29,50 +29,280 @@
       "title": "iyilang/iyi",
       "url": "https://github.com/iyilang/iyi",
       "summary": "A friendly, fast programming language for people and their agents.",
-      "published": "2026-12-20T05:36:32+00:00",
+      "published": "2026-12-21T07:47:20+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
     },
     {
-      "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
-      "title": "HerringtonDarkholme/hd-lang",
-      "url": "https://github.com/HerringtonDarkholme/hd-lang",
-      "summary": "Rustic Effects on Pythonic Goland",
-      "published": "2026-12-20T05:33:58+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "72db8d129aab207556826b252e05be8e849a63983e0349635f4c83f7219e81de",
-      "title": "ehsanmok/json",
-      "url": "https://github.com/ehsanmok/json",
-      "summary": "High-performance JSON library for Mojo🔥 with GPU acceleration",
-      "published": "2026-12-20T05:25:44+00:00",
+      "id": "b30197bc4844e1d12a79831c1427180a73590a80c74a1fb9694aa13b54469c0b",
+      "title": "MoSafi2/BlazeSeq",
+      "url": "https://github.com/MoSafi2/BlazeSeq",
+      "summary": "High-Performance FASTQ Parsing for Mojo — Zero-Copy to GPU",
+      "published": "2026-12-21T07:43:27+00:00",
       "topic": "Languages",
       "evidence": "discovery",
       "source": "Active Mojo repositories"
+    },
+    {
+      "id": "f7f02829d25c5c784f7a70d942b1486e9dc4b7f47cbe8ab67cc14300ce84e736",
+      "title": "mhieuhonda/halis-lang",
+      "url": "https://github.com/mhieuhonda/halis-lang",
+      "summary": "Memory safe systems language with effect tracking and native compilation",
+      "published": "2026-12-21T06:29:28+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "57b5dab7d2e9be39b906711258f00603641b175e8cb73d90779bf77085d213bc",
+      "title": "Rolling Release 0.2026.12.21.5012ae9",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.21.5012ae9",
+      "summary": "Rolling release from Continuous Integration",
+      "published": "2026-12-21T05:37:28+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
     },
     {
       "id": "f8d2a6caaa1b420261785f9c9578307b522f28dc7c5f0102366f4f436f9c9bf1",
       "title": "justrach/firelang",
       "url": "https://github.com/justrach/firelang",
       "summary": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets…",
-      "published": "2026-12-20T05:13:18+00:00",
+      "published": "2026-12-21T05:26:43+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "d12d66887d8dca2c1813c5db919ca227b06f974c3f005832b17e485e3547d852",
+      "title": "isaactoslow1313/when-do-rules",
+      "url": "https://github.com/isaactoslow1313/when-do-rules",
+      "summary": "Best Open WHEN/DO Rule Engine for Web micro:bit Roblox 2026",
+      "published": "2026-12-21T05:04:21+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "fe861b7f85f5588ae2246b1072f5f5f0cdc3fb60c0a7eb31c7b98ef19a9727d6",
+      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+      "url": "https://arxiv.org/abs/2612.29913",
+      "summary": "arXiv:2612.29913v1 Announce Type: cross Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "cf2560f8dbae0764d939388de31fc9032ca40ecbebb3a28add4984cdf2498f4f",
+      "title": "CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection",
+      "url": "https://arxiv.org/abs/2612.30658",
+      "summary": "arXiv:2612.30658v1 Announce Type: new Abstract: Choosing drug combinations requires evidence on efficacy, safety, feasibility, and suitability for the intended patients,…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "b83cdba702d7a72fa258b0a4bd5ca578cb812bc4d623f8cd326725db214e81b6",
+      "title": "A site-resolved representation for language-model reasoning on large crystals",
+      "url": "https://arxiv.org/abs/2612.30272",
+      "summary": "arXiv:2612.30272v1 Announce Type: cross Abstract: Language-model agents can design materials, yet they struggle to interpret atomic arrangements in large crystals.…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "a2941c8b49e033d6f1cfc25488dd8a928f775ce2b863a1d895c9d41b9477a98e",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "979bc8637d9a40dad00d0143b9fdc7a3edd2f99a90552a690929b8aa3585fabd",
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "url": "https://arxiv.org/abs/2612.31127",
+      "summary": "arXiv:2612.31127v1 Announce Type: new Abstract: As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "887f009578b91c7d34bc6393dd247d229701ec32e1500906bce3bcbb67dbff23",
+      "title": "Deadlock-free Context-free Session Types",
+      "url": "https://arxiv.org/abs/2506.20356",
+      "summary": "arXiv:2506.20356v5 Announce Type: replace Abstract: We tackle the problem of statically ensuring that message-passing programs never run into deadlocks. We…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "72bb2bf40eebbe94fc8b54f3592f61f66f3be4aefc4017826225cb14666382e5",
+      "title": "A Unified Framework for Initial Semantics",
+      "url": "https://arxiv.org/abs/2502.10811",
+      "summary": "arXiv:2502.10811v2 Announce Type: replace Abstract: Initial semantics characterizes inductive structures and their properties as initial objects in suitable categories. We…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "4db12deb192df48ff583824c3e329eb1be0850bb466bd8e4d2ceb618b1348d7b",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "41398151858f2358537c9937d57715db46752d5244cdddcdc17b956a44e70441",
+      "title": "A graded modal dependent type theory with erasure, formalized",
+      "url": "https://arxiv.org/abs/2603.29716",
+      "summary": "arXiv:2603.29716v3 Announce Type: replace-cross Abstract: We present a graded modal type theory, a dependent type theory with grades that can…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "2427ec500df52eb7ddd2711fff401267514eefe43114b0490cb2c5394cafeca0",
+      "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
+      "url": "https://arxiv.org/abs/2612.30042",
+      "summary": "arXiv:2612.30042v1 Announce Type: cross Abstract: Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "1afcd5e803afa11e669feb066ef8e38d65925250004e53dee844289ddc1f82ee",
+      "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+      "url": "https://arxiv.org/abs/2612.30258",
+      "summary": "arXiv:2612.30258v1 Announce Type: cross Abstract: Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide,…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "01f83d5462b2625a7f80e6bb60a19293518f0ee883b2d412289c7b0a7fc23d05",
+      "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+      "url": "https://arxiv.org/abs/2612.30585",
+      "summary": "arXiv:2612.30585v1 Announce Type: cross Abstract: Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "8fcc06ab40e80d44ea5db8a63cd0efcf7164244aa9114a65112f5324f746b6c7",
+      "title": "nightly-2026.12.21-6aaefc2",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.21-6aaefc2",
+      "summary": "What's Changed Lean backend: store extracted file names relative to the package root by @nomeata in #1617 New Contributors @nomeata…",
+      "published": "2026-12-21T04:34:19+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "7a69a70b651f5c95298e0fb2a73952ad1076f7493f8ce52aa2218c7a4a86c9a1",
+      "title": "Release 0.2026.12.20.7c69201",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2F0.2026.12.20.7c69201",
+      "summary": "Update crate version numbers ( #3795 ) Co-authored-by: Version Bumper Bot < 41898282+github-actions[bot]@users.noreply.github.com>",
+      "published": "2026-12-21T04:14:52+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
     },
     {
       "id": "ab585cad4351af461846df854dcb1dd5e320c16b87cb9973e6eedca2aa2705bb",
       "title": "thatstoasty/floki",
       "url": "https://github.com/thatstoasty/floki",
       "summary": "A requests like HTTP client for Mojo, leveraging libcurl under the hood.",
-      "published": "2026-12-20T05:10:56+00:00",
+      "published": "2026-12-21T03:36:52+00:00",
       "topic": "Languages",
       "evidence": "discovery",
       "source": "Active Mojo repositories"
+    },
+    {
+      "id": "2c46f430c986048e35438537ac04c3dc578b5a6a891027965b6ffaa173a1c75c",
+      "title": "ehsanmok/flare",
+      "url": "https://github.com/ehsanmok/flare",
+      "summary": "Full Networking Stack for Mojo🔥",
+      "published": "2026-12-20T23:41:29+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "60ffc09d73345da7ffc65557719f1c515724682ad33344f51aefd2e91d66cf90",
+      "title": "The compile thread's stack under AddressSanitizer: 64 MB",
+      "url": "https://github.com/aardappel/goose/commit/a051413df07af42c1bcfb1fa2c75883c438b0c7f",
+      "summary": "The compile thread's stack under AddressSanitizer: 64 MB ASan's runtime clears the shadow of the frames an exception leaves behind…",
+      "published": "2026-12-20T17:51:52+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "72db8d129aab207556826b252e05be8e849a63983e0349635f4c83f7219e81de",
+      "title": "ehsanmok/json",
+      "url": "https://github.com/ehsanmok/json",
+      "summary": "High-performance JSON library for Mojo🔥 with GPU acceleration",
+      "published": "2026-12-20T16:56:41+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "b9452b9e2bcb89ffa71fa71c22c5fbd3d5930220324939723f727e82030808c3",
+      "title": "thatstoasty/mog",
+      "url": "https://github.com/thatstoasty/mog",
+      "summary": "Terminal based text styling, formatting, and layouts!",
+      "published": "2026-12-20T15:41:36+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "4d6b6431e2645fcf5045daa4a7f3020edcc0d7c22d8d6aaf46ad3a2be889fec6",
+      "title": "test/cc_bugs: the clang division miscompile is reported, llvm/llvm-pr…",
+      "url": "https://github.com/aardappel/goose/commit/788aedf6043cec1736e1ae82bada14b10cba0a11",
+      "summary": "test/cc_bugs: the clang division miscompile is reported, llvm/llvm-project#254564",
+      "published": "2026-12-20T06:52:15+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "bcdc8a651e265cce753a6452ab012fc0c4b3e7900a0036397d446c48a7cf594e",
+      "title": "The compile thread's stack: 128 MB",
+      "url": "https://github.com/aardappel/goose/commit/0f35308cae6e4633cfb975593c729ef70d1bcdf9",
+      "summary": "The compile thread's stack: 128 MB An MSVC Debug build of the compiler, which is what CI's Windows job tests,…",
+      "published": "2026-12-20T06:40:20+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
+    },
+    {
+      "id": "9ceea9a1eaf07c7a3a1e0aade2bcb659a845c88e1e65f201541fdb201329a052",
+      "title": "llm_frontier.md: the probe build is not kept",
+      "url": "https://github.com/aardappel/goose/commit/922915fc5a9f899c781197e9b1a139e0ea29edf2",
+      "summary": "llm_frontier.md: the probe build is not kept Its measurements and what each of its prototypes took are in the note;…",
+      "published": "2026-12-20T06:40:20+00:00",
+      "topic": "Experimental languages",
+      "evidence": "upstream_activity",
+      "source": "Goose compiler development"
     },
     {
       "id": "e88c5b32780e21a27030961e21d9c324c8a1d51d7a99d767afd03a1756207cd8",
@@ -86,10 +316,10 @@
     },
     {
       "id": "f4efef316288dae2261bae2aa17cf300e96cd1c0f30833daf15d9811d46c7cb7",
-      "title": "Rolling Release 0.2026.12.20.7c69201",
+      "title": "release/rolling/0.2026.12.20.7c69201",
       "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.20.7c69201",
-      "summary": "Rolling release from Continuous Integration",
-      "published": "2026-12-20T04:01:57+00:00",
+      "summary": "release release/rolling/0.2026.12.20.7c69201",
+      "published": "2026-12-20T04:01:55+00:00",
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
@@ -100,46 +330,6 @@
       "url": "https://github.com/thatstoasty/prism",
       "summary": "Mojo CLI Library.",
       "published": "2026-12-20T03:35:36+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "b9452b9e2bcb89ffa71fa71c22c5fbd3d5930220324939723f727e82030808c3",
-      "title": "thatstoasty/mog",
-      "url": "https://github.com/thatstoasty/mog",
-      "summary": "Terminal based text styling, formatting, and layouts!",
-      "published": "2026-12-20T03:35:23+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "7e7f4e09bb6adc485164036e6c8d908b7875a5484855c46883d8edff6805cefb",
-      "title": "rul-lang/rul",
-      "url": "https://github.com/rul-lang/rul",
-      "summary": "The Rul Programming Language For AI/SI Agents.",
-      "published": "2026-12-20T03:28:09+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "87627078b623463f835715832be3726e26210dea8baabe6bb049dc3da21e5370",
-      "title": "SoorajTechie/CLPP-Luau-Bridge",
-      "url": "https://github.com/SoorajTechie/CLPP-Luau-Bridge",
-      "summary": "Best CLPP Luau Compiler 2026: C++ Style Syntax for Roblox Scripts",
-      "published": "2026-12-20T02:50:27+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "0658d0f89615917207087ba2ac0b3d3a3cfe45a7b89d144ab7bebe18b1a75002",
-      "title": "unum-science/AffineGaps",
-      "url": "https://github.com/unum-science/AffineGaps",
-      "summary": "Exact biosequence alignment and folding on GPUs — Needleman-Wunsch, Smith-Waterman, Levenshtein, Zuker, and Sankoff with Gotoh adjustments and traceback",
-      "published": "2026-12-19T22:18:45+00:00",
       "topic": "Languages",
       "evidence": "discovery",
       "source": "Active Mojo repositories"
@@ -160,26 +350,6 @@
       "url": "https://github.com/aardappel/goose/commit/75d1fbb64c73a0cd11cddb4d9ab8ff19ed6ae2cd",
       "summary": "test/cc_bugs: the C compiler bugs Goose works around, each site tagged and the index checked A comment \"C compiler bug…",
       "published": "2026-12-19T22:01:41+00:00",
-      "topic": "Experimental languages",
-      "evidence": "upstream_activity",
-      "source": "Goose compiler development"
-    },
-    {
-      "id": "87d26d629b5612f09be129ceff6bc35a15578db62bf2ab05804decd1f07fa010",
-      "title": "MSVC 19.51: /d2ssa-patterns-cmp-, for the sign of a narrow value shif…",
-      "url": "https://github.com/aardappel/goose/commit/155e4da274bb86d328424852b106689c4732611c",
-      "summary": "MSVC 19.51: /d2ssa-patterns-cmp-, for the sign of a narrow value shifted left, and /d2ssa-loop-iv-multi-exit- with it cl 19.51 at /O1…",
-      "published": "2026-12-19T22:01:40+00:00",
-      "topic": "Experimental languages",
-      "evidence": "upstream_activity",
-      "source": "Goose compiler development"
-    },
-    {
-      "id": "97a33a1adad34e4375eb9a417a938ffa37e11bb32f68ee1a3e7bc92fe989b0d1",
-      "title": "llm_frontier.md: the lowered kernels against ISPC as measured on one CPU",
-      "url": "https://github.com/aardappel/goose/commit/7962802fffd4feee9e91049d419aa66405eccb24",
-      "summary": "llm_frontier.md: the lowered kernels against ISPC as measured on one CPU",
-      "published": "2026-12-19T20:38:18+00:00",
       "topic": "Experimental languages",
       "evidence": "upstream_activity",
       "source": "Goose compiler development"
@@ -215,16 +385,6 @@
       "source": "NanoRSS releases"
     },
     {
-      "id": "e997661cf5c21e228f8a69aba04b68db4b411987e18e5537e364bae0e312f106",
-      "title": "llm_frontier.md: the lane lowering of simd for was built first, and w…",
-      "url": "https://github.com/aardappel/goose/commit/a2c6632a848539482be6e88981f49ba97e2032cd",
-      "summary": "llm_frontier.md: the lane lowering of simd for was built first, and works",
-      "published": "2026-12-19T06:13:08+00:00",
-      "topic": "Experimental languages",
-      "evidence": "upstream_activity",
-      "source": "Goose compiler development"
-    },
-    {
       "id": "3e6d28d4fd720e03b8f4afe33c56773bb8e2b53e8b376f0d8e3a48524deae339",
       "title": "nightly-2026.12.19-ab0f217",
       "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.19-ab0f217",
@@ -243,16 +403,6 @@
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
-    },
-    {
-      "id": "912277250678979b3c81bbb7aabeb4401818dc9c5ce0210b23084d22fb6fe1f1",
-      "title": "llm_frontier.md: the lane lowering of simd for is being settled first",
-      "url": "https://github.com/aardappel/goose/commit/43d724fb4fee90782f43406080093d7cc1ef43c2",
-      "summary": "llm_frontier.md: the lane lowering of simd for is being settled first",
-      "published": "2026-12-18T20:47:08+00:00",
-      "topic": "Experimental languages",
-      "evidence": "upstream_activity",
-      "source": "Goose compiler development"
     },
     {
       "id": "60a9b8e710a4f7ec39e61ba496563487939749116333bd5fb6e1f4201431b32b",
@@ -285,136 +435,6 @@
       "source": "Lightpanda"
     },
     {
-      "id": "fb4f9e8d7fa6fde80eec8d3e0d024c9e585073178e59555d12df348405ec21ab",
-      "title": "release/rolling/0.2026.12.18.da30390",
-      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.18.da30390",
-      "summary": "release release/rolling/0.2026.12.18.da30390",
-      "published": "2026-12-18T10:02:57+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Verus"
-    },
-    {
-      "id": "f0c2d57c2af57aaad4d80e070d705ab1c882f2576828fe28307806e3f8bcd49d",
-      "title": "Inlining MLIR with Machine Learning Guided Optimization",
-      "url": "https://arxiv.org/abs/2612.27620",
-      "summary": "arXiv:2612.27620v1 Announce Type: new Abstract: Compiler optimization involves selecting transformations under competing objectives, including execution performance, code size, and compilation…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "e91ead273707358f8809b026b0f6d02ed75bc15d4a23859cf59aa844b35a977a",
-      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-      "url": "https://arxiv.org/abs/2612.27948",
-      "summary": "arXiv:2612.27948v1 Announce Type: new Abstract: We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "a5b8d9b511350f7eeeddd5250257ec8374dd4f85c9582e67fa1498e45a6c77ca",
-      "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
-      "url": "https://arxiv.org/abs/2612.27881",
-      "summary": "arXiv:2612.27881v1 Announce Type: cross Abstract: Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "8668168501416f9cd006d9d05a4354704f1d3a6c858ffd4e0487d0a877c34116",
-      "title": "AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective",
-      "url": "https://arxiv.org/abs/2612.28485",
-      "summary": "arXiv:2612.28485v1 Announce Type: new Abstract: Natural-language directives (e.g., SOPs, reusable skills, and safety policies) have become the primary way to…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "8247a64eb08559171880b80c7dd6d7a4aa596e46378cb25cb11285f1ebf78c79",
-      "title": "A Compiler for Position-independent KV Cache Reuse",
-      "url": "https://arxiv.org/abs/2612.28635",
-      "summary": "arXiv:2612.28635v1 Announce Type: new Abstract: We provide a programming languages foundation for writing and mechanically optimizing programs that call Language…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "70e056f067c75cc01b399f1eac80d52254d90a9ca30833d45d1c5574f84b6715",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "69d2b3f56d75770698523b3391a8c6dcae790db2ae70bdd623ab63928dda9387",
-      "title": "A survey of AMLs in stochastic programming",
-      "url": "https://arxiv.org/abs/2612.28591",
-      "summary": "arXiv:2612.28591v1 Announce Type: cross Abstract: Algebraic modelling languages (AMLs) let analysts state mathematical programs innotation close to the mathematics and…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "6997a98adf62ba87f03d9284411b7ac2ce760ed412a7530117ed4fcf9b9e3077",
-      "title": "Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing",
-      "url": "https://arxiv.org/abs/2612.24412",
-      "summary": "arXiv:2612.24412v2 Announce Type: replace Abstract: Orthogonal persistence, migration of processes across heterogeneous machines, live reoptimization, dynamic software upgrades and fine-grained…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "68e30219acd6e7ebc8107f2b57e0d4711cc4def0d2e67a1e1de7404587ab861c",
-      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
-      "url": "https://arxiv.org/abs/2612.27996",
-      "summary": "arXiv:2612.27996v1 Announce Type: new Abstract: A developer driving a coding agent such as Claude Code from many terminals has dozens…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "56b04cfec6321c9d7751a86c209b84ebf732bccf262e91bbaf0353dae0a48cc2",
-      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
-      "url": "https://arxiv.org/abs/2612.28288",
-      "summary": "arXiv:2612.28288v1 Announce Type: new Abstract: Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "3f37ada1285347c8d82e60e527e383a6e9d95136d3a17aadbd2a13a9442c9879",
-      "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
-      "url": "https://arxiv.org/abs/2612.29125",
-      "summary": "arXiv:2612.29125v1 Announce Type: cross Abstract: Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort,…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "03c100cebf0a071cf92688bb4b69fa5d29e5a15f5d97a6d8a820eb6c0a27c9de",
-      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
-      "url": "https://arxiv.org/abs/2612.28434",
-      "summary": "arXiv:2612.28434v1 Announce Type: cross Abstract: A computational storage study requires more than an executable flow model. Researchers must decide which…",
-      "published": "2026-12-18T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
       "id": "772a9708fbc9c3457e23cf563ec81254ab7793867d02d35e9ccc97cb4eb652e9",
       "title": "nightly-2026.12.18-ab0f217",
       "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.18-ab0f217",
@@ -443,16 +463,6 @@
       "topic": "Languages",
       "evidence": "official",
       "source": "Rust Blog"
-    },
-    {
-      "id": "7aef09a060ab12b907335955ed000468eafc62be08706e9c92d9676c0dcc95cb",
-      "title": "release/rolling/0.2026.12.17.0f30852",
-      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.17.0f30852",
-      "summary": "release release/rolling/0.2026.12.17.0f30852",
-      "published": "2026-12-17T21:24:01+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Verus"
     },
     {
       "id": "7cc69343456c454b5cf681a672e12d190a1b96c242cdb42dbbf6a1d28bbf852d",
@@ -633,16 +643,6 @@
       "topic": "Tools",
       "evidence": "release",
       "source": "NanoRSS releases"
-    },
-    {
-      "id": "948fe9cd594c3c1cc24cd3060d97394b23af6e7d6bfc654381f76325a4998182",
-      "title": "nightly-2026.12.15-b89ab1e",
-      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.15-b89ab1e",
-      "summary": "What's Changed Update Charon by @N1ark in #1626 Full Changelog : nightly-2026.12.08-0a8562f...nightly-2026.12.15-b89ab1e",
-      "published": "2026-12-15T04:37:24+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Aeneas Rust verification"
     },
     {
       "id": "12a2976456cbdc9ea5ce1ac22189f9050df21f4e1aa03cd1b26dd83f1fe999d6",
