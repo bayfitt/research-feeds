@@ -1,55 +1,45 @@
 {
   "schema": 1,
-  "edition_at": "2026-12-22T12:05:02+00:00",
-  "checked_at": "2026-12-22T12:01:42+00:00",
+  "edition_at": "2026-12-23T12:05:19+00:00",
+  "checked_at": "2026-12-23T12:01:36+00:00",
   "source_count": 27,
   "items": [
     {
-      "id": "fcc9fc279e2aa86991efadebc694075d4f61a82e1c07b748a0bb3f8a1d25a15c",
-      "title": "HerringtonDarkholme/hd-lang",
-      "url": "https://github.com/HerringtonDarkholme/hd-lang",
-      "summary": "Rustic Effects on Pythonic Goland",
-      "published": "2026-12-22T10:00:21+00:00",
+      "id": "f18b22b215bb0ed7d4f45f06ad1b2b543953cb65861cd5e5c2b069dd1a7ebbed",
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "summary": "A stupidly fast language for building anything.",
+      "published": "2026-12-23T12:01:14+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "55835244bdf5ceeb1b17aa8b9aba6f67e4638e277001b5560c26fc30132a12e2",
+      "title": "yetalit/Mojmelo",
+      "url": "https://github.com/yetalit/Mojmelo",
+      "summary": "Machine Learning algorithms in pure Mojo 🔥",
+      "published": "2026-12-23T12:01:01+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
     },
     {
       "id": "5623420651c0d9553861b6542d8d3fcd92ce56950d3da7d82dd7dc9ce688740b",
       "title": "iyilang/iyi",
       "url": "https://github.com/iyilang/iyi",
       "summary": "A friendly, fast programming language for people and their agents.",
-      "published": "2026-12-22T10:00:00+00:00",
+      "published": "2026-12-23T11:53:24+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "73870843cbd6bc5be4c76d0f07422284bb9deae1f139b42b48be38a0b33adb7c",
-      "title": "vx-lang/Vx",
-      "url": "https://github.com/vx-lang/Vx",
-      "summary": "Vx: one language, every chip.",
-      "published": "2026-12-22T09:49:36+00:00",
-      "topic": "Experimental languages",
-      "evidence": "discovery",
-      "source": "Recent experimental language implementations"
-    },
-    {
-      "id": "b30197bc4844e1d12a79831c1427180a73590a80c74a1fb9694aa13b54469c0b",
-      "title": "MoSafi2/BlazeSeq",
-      "url": "https://github.com/MoSafi2/BlazeSeq",
-      "summary": "High-Performance FASTQ Parsing for Mojo — Zero-Copy to GPU",
-      "published": "2026-12-22T09:28:57+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
     },
     {
       "id": "7b7807c08b28f5250505da48459a246481e46a32573c9bd2e22bd21532607299",
       "title": "ellipog/calx",
       "url": "https://github.com/ellipog/calx",
       "summary": "A general-purpose compiled language: memory-safe without a GC, strict by default, deterministic math, parallel loops checked while it compiles, and…",
-      "published": "2026-12-22T09:15:14+00:00",
+      "published": "2026-12-23T11:49:45+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
@@ -59,20 +49,240 @@
       "title": "pledgeandgrow/fid",
       "url": "https://github.com/pledgeandgrow/fid",
       "summary": "Fid: a self-hosted systems language with ownership, effects and compiler-checked safety rules. Native Windows and Linux executables with no C…",
-      "published": "2026-12-22T09:05:14+00:00",
+      "published": "2026-12-23T11:47:36+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
     },
     {
-      "id": "87627078b623463f835715832be3726e26210dea8baabe6bb049dc3da21e5370",
-      "title": "SoorajTechie/CLPP-Luau-Bridge",
-      "url": "https://github.com/SoorajTechie/CLPP-Luau-Bridge",
-      "summary": "Best CLPP Luau Compiler 2026: C++ Style Syntax for Roblox Scripts",
-      "published": "2026-12-22T08:11:09+00:00",
+      "id": "0aed8b9cd0bf0d48c81e8246ff0a0cc0d0680b5e650d3ad9ebd90c6dbc72bdae",
+      "title": "sbrunk/duckdb.mojo",
+      "url": "https://github.com/sbrunk/duckdb.mojo",
+      "summary": "Mojo Bindings for DuckDB: queries, UDFs, extensions and portable GPU compute.",
+      "published": "2026-12-23T11:38:46+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "f8d2a6caaa1b420261785f9c9578307b522f28dc7c5f0102366f4f436f9c9bf1",
+      "title": "justrach/firelang",
+      "url": "https://github.com/justrach/firelang",
+      "summary": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets…",
+      "published": "2026-12-23T10:28:09+00:00",
       "topic": "Experimental languages",
       "evidence": "discovery",
       "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "7e7f4e09bb6adc485164036e6c8d908b7875a5484855c46883d8edff6805cefb",
+      "title": "rul-lang/rul",
+      "url": "https://github.com/rul-lang/rul",
+      "summary": "The Rul Programming Language For AI/SI Agents.",
+      "published": "2026-12-23T10:00:31+00:00",
+      "topic": "Experimental languages",
+      "evidence": "discovery",
+      "source": "Recent experimental language implementations"
+    },
+    {
+      "id": "eca7982d9c9744fd41f558eacdaebb01c0840518b746bd70d2b1e74322916059",
+      "title": "Limnetic-Git/mojelly",
+      "url": "https://github.com/Limnetic-Git/mojelly",
+      "summary": "Fast and simple backend framework for Mojo 🍇",
+      "published": "2026-12-23T07:13:18+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "cad09eacb0b90f9790c95046aa48bd69afccff6ec453141bfeddba00872914f0",
+      "title": "Rolling Release 0.2026.12.23.ee52eac",
+      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.23.ee52eac",
+      "summary": "Rolling release from Continuous Integration",
+      "published": "2026-12-23T07:07:02+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Verus"
+    },
+    {
+      "id": "f431b94964d2124f7bd9092bf8a4c0147af145ecd1757341e01cb13bdadb647e",
+      "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+      "url": "https://arxiv.org/abs/2612.37106",
+      "summary": "arXiv:2612.37106v1 Announce Type: new Abstract: Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery,…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "e872c277de426a1b8c015ab5f9a06218b17711b6519de3024c0eb8edc739c9a6",
+      "title": "Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking",
+      "url": "https://arxiv.org/abs/2612.35978",
+      "summary": "arXiv:2612.35978v1 Announce Type: new Abstract: Spearheaded by the success of Rust, borrow checking is nowadays considered a practical approach to…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "d34dcc8f4701841afd6ed443a3f9e13cc33554cdad85ef3857b370b6acf21443",
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "url": "https://arxiv.org/abs/2612.37607",
+      "summary": "arXiv:2612.37607v1 Announce Type: new Abstract: Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "d28c7e5d8313e6f12d298fd3a6adb5113d59cf6bdd7eba3121d15e0e97910ec2",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731",
+      "summary": "arXiv:2612.37731v1 Announce Type: new Abstract: LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "c35b7d732161a3cb6897bcf1d58d425cf544fcaa553fa61a1a5c326dd51ab08c",
+      "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+      "url": "https://arxiv.org/abs/2612.37611",
+      "summary": "arXiv:2612.37611v1 Announce Type: cross Abstract: We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "849f274f1a7a270e6557d68b833dfa063e185a7c7114012feef61afb4df26e0a",
+      "title": "Efficient Datalog Processing in Recursive SQL",
+      "url": "https://arxiv.org/abs/2612.37274",
+      "summary": "arXiv:2612.37274v1 Announce Type: cross Abstract: Datalog's concise, rule-based syntax makes it a natural fit for fixed-point problems such as graph…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "77216947f2c6c8c149bcc26580f96a0d099d0d83626440515f38a3f05c6502dd",
+      "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch",
+      "url": "https://arxiv.org/abs/2612.35687",
+      "summary": "arXiv:2612.35687v1 Announce Type: cross Abstract: Machine learning workloads frequently encounter variable sequence lengths, batch sizes, and image resolutions. While PyTorch's…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "528facfc262037f654ba1890f078c9581aeff9b03ef0a7260383ddf8b3b27b87",
+      "title": "Lifecycle Cost Modeling for Shared Enumeration and Redundant Computation Elimination",
+      "url": "https://arxiv.org/abs/2612.36869",
+      "summary": "arXiv:2612.36869v1 Announce Type: new Abstract: Sharing an enumeration mapping reduces duplicate mappings and identifier conversions, but can inflate the storage…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "405a1b98146e787f98f0c3240f3bb9207d96a24df2b6b509bff58df7e23ac1e0",
+      "title": "Cost-Effective Communication: An Auction-based Method for Language Agent Interaction",
+      "url": "https://arxiv.org/abs/2511.13193",
+      "summary": "arXiv:2511.13193v4 Announce Type: replace Abstract: Multi-agent systems (MAS) built on large language models (LLMs) often suffer from inefficient \"free-for-all\" communication,…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "3a205010694e9e95089ca6fe37823107de61dbf91ed41279ad43032b12c57ffc",
+      "title": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
+      "url": "https://arxiv.org/abs/2612.36864",
+      "summary": "arXiv:2612.36864v1 Announce Type: new Abstract: As AI and multiagent systems (MASs) increasingly influence consequential decisions such as lending, hiring, and…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "1afcd5e803afa11e669feb066ef8e38d65925250004e53dee844289ddc1f82ee",
+      "title": "Code as Policies via Geometry-Conditioned Evolution",
+      "url": "https://arxiv.org/abs/2612.30258",
+      "summary": "arXiv:2612.30258v2 Announce Type: replace-cross Abstract: Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide,…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Research",
+      "evidence": "preprint",
+      "source": "arXiv Programming Languages"
+    },
+    {
+      "id": "05c69f8dfd38b55d3fba6e7f230945690bb9e3639b7f64a87cfb1f756e73f9e6",
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+      "url": "https://arxiv.org/abs/2612.37674",
+      "summary": "arXiv:2612.37674v1 Announce Type: new Abstract: Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally…",
+      "published": "2026-12-23T05:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "preprint",
+      "source": "arXiv experimental AI and agents"
+    },
+    {
+      "id": "a017eb7e871d7825ffb488e97d5f93ce768f5d6c463128a9c09b40e8ae39f2a1",
+      "title": "nightly-2026.12.23-6aaefc2",
+      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.23-6aaefc2",
+      "summary": "What's Changed Lean backend: store extracted file names relative to the package root by @nomeata in #1617 New Contributors @nomeata…",
+      "published": "2026-12-23T04:38:38+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Aeneas Rust verification"
+    },
+    {
+      "id": "b30197bc4844e1d12a79831c1427180a73590a80c74a1fb9694aa13b54469c0b",
+      "title": "MoSafi2/BlazeSeq",
+      "url": "https://github.com/MoSafi2/BlazeSeq",
+      "summary": "High-Performance FASTQ Parsing for Mojo — Zero-Copy to GPU",
+      "published": "2026-12-23T00:21:32+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "e81900060a46b22fd17690d1c366857267977b52141d1c23ea2917243b397b54",
+      "title": "kani-0.69.0",
+      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.69.0",
+      "summary": "Kani Rust verifier release bundle version 0.69.0. Breaking Changes Kani now uses beta-2026-12-22 , the first Rust 1.102 beta, instead…",
+      "published": "2026-12-22T21:59:59+00:00",
+      "topic": "Verification",
+      "evidence": "release",
+      "source": "Kani"
+    },
+    {
+      "id": "ab585cad4351af461846df854dcb1dd5e320c16b87cb9973e6eedca2aa2705bb",
+      "title": "thatstoasty/floki",
+      "url": "https://github.com/thatstoasty/floki",
+      "summary": "A requests like HTTP client for Mojo, leveraging libcurl under the hood.",
+      "published": "2026-12-22T21:56:49+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "5741f9c3a3cb4202c0202400adaf5d145faff31b05f3182502808549af9ec22c",
+      "title": "thatstoasty/prism",
+      "url": "https://github.com/thatstoasty/prism",
+      "summary": "Mojo CLI Library.",
+      "published": "2026-12-22T21:54:08+00:00",
+      "topic": "Languages",
+      "evidence": "discovery",
+      "source": "Active Mojo repositories"
+    },
+    {
+      "id": "b6fe7cf3505770a89ad386cfd4311999010f9f9dde08209613eb2fe98366423e",
+      "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "url": "https://sakana.ai/dena-marlin/",
+      "summary": "左から、Sakana AIの飯塚航己、DeNAの加茂雄亮さん、Sakana AIの大村壮太 経営幹部から約70人へ。新規事業、投資戦略、海外展開での活用 DeNAグループエグゼクティブ, IT本部 AI・データ戦略統括部 統括部長・加茂雄亮さんに、Sakana AIのプロダクト責任者・大村壮太と、Sakana Marlinのプロダクトオーナー・飯塚航己が話を伺いました。 この記事のポイント Sakana Marlinの利用は、経営幹部から新規事業、投資戦略、海外展開のメンバーへ広がり、約70人に 選んだ理由は、調査の品質が一定の水準で安定していることと、コストの分かりやすさ 新規事業の仮説検証、投資の初期判断、海外の規制の下調べなどに活用 大村 「AIオールイン」を掲げるDeNAさんが、どんな課題を抱え、何を期待してSakana Marlin（以下、Marlin）を選ばれたのか、伺えますか。 加茂 DeNAは「AIオールイン」を掲げて、全社でAIネイティブ化を進めています。人員の半数を新規事業や注力領域へシフトしていく中で、エンジニアがビジネスや",
+      "published": "2026-12-22T15:00:00+00:00",
+      "topic": "Experimental AI",
+      "evidence": "research_lab",
+      "source": "Sakana AI research"
     },
     {
       "id": "020428ceb98e30dc996f21844fee231138da71652442a23e8a9670a1fd0222b7",
@@ -83,26 +293,6 @@
       "topic": "Tools",
       "evidence": "release",
       "source": "NanoRSS releases"
-    },
-    {
-      "id": "ea745ec1a3527bd03fe968a4900b2efc95f2c9128bc228fae66c05c56ec3983d",
-      "title": "modular/modular",
-      "url": "https://github.com/modular/modular",
-      "summary": "The Modular Platform (includes MAX & Mojo)",
-      "published": "2026-12-22T07:42:07+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "6b2fdf7870be84fa5496f93ba7776fd1ef96037588010b34fa76288c27754b44",
-      "title": "modular/mojo-gpu-puzzles",
-      "url": "https://github.com/modular/mojo-gpu-puzzles",
-      "summary": "Learn GPU Programming in Mojo🔥 by Solving Puzzles",
-      "published": "2026-12-22T07:17:53+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
     },
     {
       "id": "b668565d29a136c977ac71f0f93fe6b49fde8583950b506d70f654cf68e766e3",
@@ -175,16 +365,6 @@
       "source": "Goose compiler development"
     },
     {
-      "id": "75c12c28c43c05742fc8313bb6673ec62a0a8559a066a045db3696ac5bad46fc",
-      "title": "forfudan/decimo",
-      "url": "https://github.com/forfudan/decimo",
-      "summary": "An arbitrary-precision integer, decimal, binary floating-point, rational, and complex library for Mojo, written in pure Mojo, with a 128-bit fixed-point…",
-      "published": "2026-12-22T04:57:22+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
       "id": "127d1d1ccd7a3fabdf0c89b8ddf157c1b57f7515da85f505989fa3d926d065e9",
       "title": "nightly-2026.12.22-6aaefc2",
       "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.22-6aaefc2",
@@ -225,26 +405,6 @@
       "source": "Goose compiler development"
     },
     {
-      "id": "ab585cad4351af461846df854dcb1dd5e320c16b87cb9973e6eedca2aa2705bb",
-      "title": "thatstoasty/floki",
-      "url": "https://github.com/thatstoasty/floki",
-      "summary": "A requests like HTTP client for Mojo, leveraging libcurl under the hood.",
-      "published": "2026-12-21T21:49:03+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
-      "id": "0aed8b9cd0bf0d48c81e8246ff0a0cc0d0680b5e650d3ad9ebd90c6dbc72bdae",
-      "title": "sbrunk/duckdb.mojo",
-      "url": "https://github.com/sbrunk/duckdb.mojo",
-      "summary": "Mojo Bindings for DuckDB: queries, UDFs, extensions and portable GPU compute.",
-      "published": "2026-12-21T21:39:13+00:00",
-      "topic": "Languages",
-      "evidence": "discovery",
-      "source": "Active Mojo repositories"
-    },
-    {
       "id": "d68b554e6ef3b8c15aca4e7cd50a123c48c330091b976c49eacc1e35548ef264",
       "title": "v0.23.0-pre.4",
       "url": "https://github.com/tracel-ai/burn/releases/tag/v0.23.0-pre.4",
@@ -256,10 +416,10 @@
     },
     {
       "id": "854cfc4f4aca498d512a37d65a741a6c58cb8ec06826cd2bfd07dd2568a41b73",
-      "title": "Rolling Release 0.2026.12.21.462108d",
+      "title": "release/rolling/0.2026.12.21.462108d",
       "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.21.462108d",
-      "summary": "Rolling release from Continuous Integration",
-      "published": "2026-12-21T15:17:40+00:00",
+      "summary": "release release/rolling/0.2026.12.21.462108d",
+      "published": "2026-12-21T15:17:38+00:00",
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
@@ -283,126 +443,6 @@
       "topic": "Verification",
       "evidence": "release",
       "source": "Verus"
-    },
-    {
-      "id": "fe861b7f85f5588ae2246b1072f5f5f0cdc3fb60c0a7eb31c7b98ef19a9727d6",
-      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
-      "url": "https://arxiv.org/abs/2612.29913",
-      "summary": "arXiv:2612.29913v1 Announce Type: cross Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "cf2560f8dbae0764d939388de31fc9032ca40ecbebb3a28add4984cdf2498f4f",
-      "title": "CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection",
-      "url": "https://arxiv.org/abs/2612.30658",
-      "summary": "arXiv:2612.30658v1 Announce Type: new Abstract: Choosing drug combinations requires evidence on efficacy, safety, feasibility, and suitability for the intended patients,…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "b83cdba702d7a72fa258b0a4bd5ca578cb812bc4d623f8cd326725db214e81b6",
-      "title": "A site-resolved representation for language-model reasoning on large crystals",
-      "url": "https://arxiv.org/abs/2612.30272",
-      "summary": "arXiv:2612.30272v1 Announce Type: cross Abstract: Language-model agents can design materials, yet they struggle to interpret atomic arrangements in large crystals.…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "a2941c8b49e033d6f1cfc25488dd8a928f775ce2b863a1d895c9d41b9477a98e",
-      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-      "url": "https://arxiv.org/abs/2612.29781",
-      "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "979bc8637d9a40dad00d0143b9fdc7a3edd2f99a90552a690929b8aa3585fabd",
-      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
-      "url": "https://arxiv.org/abs/2612.31127",
-      "summary": "arXiv:2612.31127v1 Announce Type: new Abstract: As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "887f009578b91c7d34bc6393dd247d229701ec32e1500906bce3bcbb67dbff23",
-      "title": "Deadlock-free Context-free Session Types",
-      "url": "https://arxiv.org/abs/2506.20356",
-      "summary": "arXiv:2506.20356v5 Announce Type: replace Abstract: We tackle the problem of statically ensuring that message-passing programs never run into deadlocks. We…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "72bb2bf40eebbe94fc8b54f3592f61f66f3be4aefc4017826225cb14666382e5",
-      "title": "A Unified Framework for Initial Semantics",
-      "url": "https://arxiv.org/abs/2502.10811",
-      "summary": "arXiv:2502.10811v2 Announce Type: replace Abstract: Initial semantics characterizes inductive structures and their properties as initial objects in suitable categories. We…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "4db12deb192df48ff583824c3e329eb1be0850bb466bd8e4d2ceb618b1348d7b",
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
-    },
-    {
-      "id": "41398151858f2358537c9937d57715db46752d5244cdddcdc17b956a44e70441",
-      "title": "A graded modal dependent type theory with erasure, formalized",
-      "url": "https://arxiv.org/abs/2603.29716",
-      "summary": "arXiv:2603.29716v3 Announce Type: replace-cross Abstract: We present a graded modal type theory, a dependent type theory with grades that can…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "2427ec500df52eb7ddd2711fff401267514eefe43114b0490cb2c5394cafeca0",
-      "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
-      "url": "https://arxiv.org/abs/2612.30042",
-      "summary": "arXiv:2612.30042v1 Announce Type: cross Abstract: Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "1afcd5e803afa11e669feb066ef8e38d65925250004e53dee844289ddc1f82ee",
-      "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
-      "url": "https://arxiv.org/abs/2612.30258",
-      "summary": "arXiv:2612.30258v1 Announce Type: cross Abstract: Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide,…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Research",
-      "evidence": "preprint",
-      "source": "arXiv Programming Languages"
-    },
-    {
-      "id": "01f83d5462b2625a7f80e6bb60a19293518f0ee883b2d412289c7b0a7fc23d05",
-      "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
-      "url": "https://arxiv.org/abs/2612.30585",
-      "summary": "arXiv:2612.30585v1 Announce Type: cross Abstract: Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "preprint",
-      "source": "arXiv experimental AI and agents"
     },
     {
       "id": "8fcc06ab40e80d44ea5db8a63cd0efcf7164244aa9114a65112f5324f746b6c7",
@@ -503,16 +543,6 @@
       "topic": "Verification",
       "evidence": "release",
       "source": "Aeneas Rust verification"
-    },
-    {
-      "id": "575b34b964b858ad6a7082c3944c7a22bd91eceebf60971632323ad89ec4b0d3",
-      "title": "release/rolling/0.2026.12.18.ea8c0d6",
-      "url": "https://github.com/verus-lang/verus/releases/tag/release%2Frolling%2F0.2026.12.18.ea8c0d6",
-      "summary": "release release/rolling/0.2026.12.18.ea8c0d6",
-      "published": "2026-12-18T22:00:05+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Verus"
     },
     {
       "id": "fd1ac2b387e0c9b5257417ebe8a700d17497020ce100d2b5918b4f1d219cbe83",
@@ -633,16 +663,6 @@
       "topic": "Verification",
       "evidence": "release",
       "source": "Lean 4"
-    },
-    {
-      "id": "82b829149021e5201d105cc8e2be8d86417aef86ec0bd46c6b8270919c97ea4a",
-      "title": "nightly-2026.12.17-ab0f217",
-      "url": "https://github.com/AeneasVerif/aeneas/releases/tag/nightly-2026.12.17-ab0f217",
-      "summary": "What's Changed Update Charon by @N1ark in #1651 Full Changelog : nightly-2026.12.12-b89ab1e...nightly-2026.12.17-ab0f217",
-      "published": "2026-12-17T04:31:21+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Aeneas Rust verification"
     },
     {
       "id": "d4921f0b960bfd5ceb2370ae3963f63ab137db0d5ec2dcfd02f17dcbf2771307",
@@ -903,16 +923,6 @@
       "topic": "Languages",
       "evidence": "official",
       "source": "Rust Blog"
-    },
-    {
-      "id": "a3e2f37294cfcf05d533c1488eb106c6478a771fc110bc27a9c5bda634c4d4e5",
-      "title": "Sakana Marlinアップデート：調査の深さと速さを引き上げる新モード「Twilight 2.0」「Midnight 2.0」と、スライド出力の刷新",
-      "url": "https://sakana.ai/marlin-update-2/",
-      "summary": "（English Announcement Below.） Sakana AIは本日、「 Sakana Marlin 」をアップデートし、調査の深さ・速さ・広さを引き上げる2つの新モード「Twilight 2.0」「Midnight 2.0」を追加しました。あわせて、Microsoft PowerPoint形式でのスライド出力機能も大幅に刷新しています。 Twilight 2.0：より短時間で、多角的な検討を Midnight 2.0：最も広い視野で、新たな発見を なお、従来のSakana Marlinは、軽量な「Sunlight」モードとして引き続きご利用いただけます。 海は、深さによってその姿を変えます。太陽の光が届く浅い層は「Sunlight zone」、わずかな光だけが届く層は「Twilight zone」、そして光がまったく届かない深い層は「Midnight…",
-      "published": "2026-11-25T15:00:00+00:00",
-      "topic": "Experimental AI",
-      "evidence": "research_lab",
-      "source": "Sakana AI research"
     },
     {
       "id": "2e19253995243cec28ed3b9f8081261229940daf8603d9bcc93273d67a6881d6",
@@ -1590,16 +1600,6 @@
       "url": "https://github.com/model-checking/kani/releases/tag/kani-0.64.0",
       "summary": "[0.64.0] Major Changes Add support for loop modifies in loop contracts by @thanhnguyen-aws in #4174 Autoharness: Derive Arbitrary for structs…",
       "published": "2025-07-03T20:47:10+00:00",
-      "topic": "Verification",
-      "evidence": "release",
-      "source": "Kani"
-    },
-    {
-      "id": "bfa249752e9ccc807cd86488ecb48ad57e686684ece7d214cc05cfb7818c1693",
-      "title": "kani-0.63.0",
-      "url": "https://github.com/model-checking/kani/releases/tag/kani-0.63.0",
-      "summary": "Kani Rust verifier release bundle version 0.63.0. Breaking Changes Finish deprecating --enable-unstable , --restrict-vtable , and --write-json-symtab by @carolynzech in…",
-      "published": "2025-06-10T18:17:15+00:00",
       "topic": "Verification",
       "evidence": "release",
       "source": "Kani"
